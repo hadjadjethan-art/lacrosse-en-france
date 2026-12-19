@@ -1,0 +1,26 @@
+name: Publier le site
+on:
+  push: {branches: [main]}
+  workflow_dispatch:
+permissions: {contents: read, pages: write, id-token: write}
+concurrency: {group: pages, cancel-in-progress: true}
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    environment: {name: github-pages, url: "${{ steps.d.outputs.page_url }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Polices libres (Anton, Cabin, Lato)
+        run: |
+          mkdir -p statique/polices /tmp/p && cd /tmp/p
+          npm install --no-save --ignore-scripts @fontsource/anton@5.3.1 @fontsource/cabin@5.3.1 @fontsource/lato@5.3.1
+          F=node_modules/@fontsource
+          cp $F/anton/files/anton-latin-400-normal.woff2 $F/cabin/files/cabin-latin-400-normal.woff2 $F/cabin/files/cabin-latin-600-normal.woff2 $F/cabin/files/cabin-latin-400-italic.woff2 $F/lato/files/lato-latin-700-normal.woff2 "$GITHUB_WORKSPACE/statique/polices/"
+          cp $F/anton/LICENSE "$GITHUB_WORKSPACE/statique/polices/LICENCE.txt"
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pyyaml markdown && python construire.py
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: public}
+      - id: d
+        uses: actions/deploy-pages@v4
