@@ -1,0 +1,44 @@
+# Une entrée par page réellement consultée. "lu" = date de consultation.
+afl-apropos: {titre: "À propos", editeur: France Lacrosse, url: "https://francelacrosse.org/a-propos", lu: 2026-12-19}
+afl-clubs: {titre: "Clubs de lacrosse en France", editeur: France Lacrosse, url: "https://francelacrosse.org/clubs-fr", lu: 2026-12-19}
+afl-equipes: {titre: "Équipes nationales", editeur: France Lacrosse, url: "https://francelacrosse.org/equipes-nationales", lu: 2026-12-19}
+afl-evenements: {titre: "Événements", editeur: France Lacrosse, url: "https://francelacrosse.org/evenements", lu: 2026-12-19}
+afl-ri: {titre: "Règlement intérieur (17 août 2024)", editeur: Association française de lacrosse, url: "https://francelacrosse.org/s/AFL-REGLEMENT-INTERIEUR.pdf", lu: 2026-12-19}
+afl-championnat: {titre: "Championnat de France sixes masculin, règlement 2025-26", editeur: Association française de lacrosse, url: "", lu: 2026-12-19, note: "Document transmis pour l'encyclopédie, sans adresse publique. La date d'approbation y est laissée en blanc."}
+wl-sixes: {titre: "Sixes Lacrosse, Official Playing Rules 2026-2028, version 2.0 (mai 2026)", editeur: World Lacrosse, url: "https://worldlacrosse.sport/wp-content/uploads/2026/05/26-28-Sixes-Rule-Book_v2_0526.pdf", lu: 2026-12-19}
+wl-field-h: {titre: "Men's Field Lacrosse, Official Playing Rules 2025-2027, version 1.1", editeur: World Lacrosse, url: "https://worldlacrosse.sport/wp-content/uploads/2026/01/WL_Mens-Rules_25-27_FINAL_1.1.pdf", lu: 2026-12-19}
+wl-field-f: {titre: "Women's Field Lacrosse, Official Playing Rules 2025-2026, version 1.1", editeur: World Lacrosse, url: "https://worldlacrosse.sport/wp-content/uploads/2025/03/2025_2026-WF-Rulebook_FINALv1.1-1.pdf", lu: 2026-12-19}
+wl-box: {titre: "Box Lacrosse, Official Playing Rules 2026-2028, version 2 (mai 2026)", editeur: World Lacrosse, url: "https://worldlacrosse.sport/wp-content/uploads/2026/05/26-28-Box-Rule-Book_v2_0526.pdf", lu: 2026-12-19}
+wl-wesq: {titre: "Six teams roll to wins on day one of Women's European Sixes Qualifier", editeur: World Lacrosse, url: "https://worldlacrosse.sport/six-teams-roll-to-wins-on-day-one-of-womens-european-sixes-qualifier-for-the-world-games-2025/", lu: 2026-12-19}
+bnf: {titre: "Lacross, photographie de l'Agence Rol", editeur: BnF Essentiels, url: "https://essentiels.bnf.fr/fr/image/d8c15fe3-4f10-480a-b47f-a715ede5ba72-lacross", lu: 2026-12-19}
+lille: {titre: "Présentation du LML", editeur: Lille Métropole Lacrosse, url: "https://www.lille-metropole-lacrosse.com/page/878051-presentation-du-lml", lu: 2026-12-19}
+orleans-site: {titre: "Orléans Lacrosse, accueil", editeur: Orléans Lacrosse, url: "https://orleanslacrosse.wixsite.com/orleanslacrosse", lu: 2026-12-19}
+orleans-dragons: {titre: "The Dragons", editeur: Orléans Lacrosse, url: "https://orleanslacrosse.wixsite.com/orleanslacrosse/les-dragons-dorlans", lu: 2026-12-19}
+orleans-2018: {titre: "Orléans accueille le premier championnat de France de Lacrosse", editeur: Orléans Lacrosse, url: "https://orleanslacrosse.wixsite.com/orleanslacrosse/single-post/2018/08/10/Orl%C3%A9ans-accueille-le-premier-championnat-de-France-de-Lacrosse", lu: 2026-12-19, note: "Page retirée du site. Texte lu par extraits dans un moteur de recherche."}
+orleans-besancon: {titre: "Lacrosse Besançon", editeur: Orléans Lacrosse, url: "https://orleanslacrosse.wixsite.com/orleanslacrosse/copie-de-troyes-lacrosse", lu: 2026-12-19}
+orleans-ville: {titre: "Championnat de France de lacrosse (8 juin 2026)", editeur: Ville d'Orléans, url: "https://www.orleans.fr/actualites/detail/championnat-de-france-de-lacrosse", lu: 2026-12-19}
+ici-gironde: {titre: "Saint-Médard-en-Jalles champion de France de la crosse (7 octobre 2025)", editeur: ICI Gironde, url: "https://www.ici.fr/emissions/100-sport-en-gironde/saint-medard-en-jalles-champion-de-france-de-la-crosse-4721772", lu: 2026-12-19}
+ici-orleans-bilan: {titre: "Pour le lacrosse et les Dragons d'Orléans, l'heure du bilan (19 juin 2026)", editeur: ICI Orléans, url: "https://www.ici.fr/emissions/la-minute-sport-ici-orleans/la-minute-sport-pour-le-lacrosse-et-les-dragons-d-orleans-l-heure-du-bilan-9435353", lu: 2026-12-19}
+ici-orleans-2024: {titre: "Le lacrosse se pratique à l'ASPTT Orléans (9 septembre 2024)", editeur: ICI Orléans, url: "https://www.ici.fr/sports/tous-les-sports/future-discipline-olympique-en-2028-a-los-angeles-le-lacrosse-se-pratique-a-l-asptt-orleans-3171325", lu: 2026-12-19}
+f3-orleans: {titre: "Entretien avec Philip Grégoire, pionnier orléanais", editeur: France 3 Centre-Val de Loire, url: "https://france3-regions.franceinfo.fr/centre-val-de-loire/loiret/le-lacrosse-la-discipline-la-plus-populaire-des-competitions-universitaires-saint-denis-en-val-45-762810.html", lu: 2026-12-19}
+f3-angers: {titre: "Le jeu le plus rapide sur deux pieds (octobre 2026)", editeur: France 3 Pays de la Loire, url: "https://france3-regions.franceinfo.fr/pays-de-la-loire/maine-et-loire/angers/le-jeu-le-plus-rapide-sur-deux-pieds-on-vous-explique-le-lacrosse-ce-sport-populaire-outre-atlantique-3431859.html", lu: 2026-12-19}
+parisien-troyes: {titre: "Un étudiant de Troyes crée son club de lacrosse (12 novembre 2026)", editeur: Le Parisien, url: "https://www.leparisien.fr/marne-51/un-etudiant-de-troyes-cree-son-club-de-lacrosse-pour-faire-connaitre-ce-sport-olympique-12-11-2026-IIUZPR5SV5EQ5H4MEI3B25MOJY.php", lu: 2026-12-19}
+ouest-france: {titre: "Les Bâtisseurs de Nantes pratiquent un sport devenu olympique (15 septembre 2026)", editeur: Ouest-France, url: "https://www.ouest-france.fr/sport/a-la-decouverte-du-lacrosse-avec-le-club-des-batisseurs-de-nantes-la-discipline-peut-devenir-plus-populaire-57f2c492-b047-11f1-9efe-700ca10f06b2", lu: 2026-12-19, note: "Seuls le titre et le début de l'article ont pu être lus."}
+depeche: {titre: "Le club Naaki Comminges en route vers les championnats de France (2 octobre 2024)", editeur: La Dépêche, url: "https://www.ladepeche.fr/2024/10/02/le-club-naaki-comminges-en-route-vers-les-championnats-de-france-12234476.php", lu: 2026-12-19}
+gremag: {titre: "Le Lacrosse débarque !", editeur: Gre.mag, url: "https://www.gre-mag.fr/breves/le-lacrosse-debarque%E2%80%89/", lu: 2026-12-19}
+isere-grenoble: {titre: "Grenoble Lacrosse", editeur: Isère Lacrosse, url: "https://iserelacrosse.fr/grenoble-lacrosse.html", lu: 2026-12-19}
+isere-union: {titre: "Union Rhodanienne de Lacrosse", editeur: Isère Lacrosse, url: "https://iserelacrosse.fr/union-rhodanienne-lacrosse.html", lu: 2026-12-19}
+isere-terres: {titre: "Terres Froides Lacrosse Club", editeur: Isère Lacrosse, url: "https://iserelacrosse.fr/terres-froides-lacrosse.html", lu: 2026-12-19}
+gml: {titre: "Présentation de GML", editeur: Grenoble Lacrosse, url: "https://grenoble-lacrosse.assoconnect.com/page/3462041-presentation-de-gml", lu: 2026-12-19}
+smj-helloasso: {titre: "SMJ Lacrosse", editeur: HelloAsso, url: "https://www.helloasso.com/associations/smj-lacrosse", lu: 2026-12-19}
+toulouse-helloasso: {titre: "Toulouse Lacrosse", editeur: HelloAsso, url: "https://www.helloasso.com/associations/toulouse-lacrosse", lu: 2026-12-19}
+lyon-insta: {titre: "@lyonlacrosse", editeur: Lyon Lacrosse sur Instagram, url: "https://www.instagram.com/lyonlacrosse/", lu: 2026-12-19}
+paris: {titre: "Paris Lacrosse, accueil", editeur: Paris Lacrosse, url: "https://www.parislacrosse.fr/", lu: 2026-12-19}
+laxallstars: {titre: "Fireside Chat With Coach Billy Tauzin, Team France (12 juillet 2010)", editeur: Lacrosse All Stars, url: "https://laxallstars.com/fireside-chat-with-coach-billy-tauzin-team-france/", lu: 2026-12-19}
+wp-france: {titre: "Crosse en France", editeur: Wikipédia, url: "https://fr.wikipedia.org/wiki/Crosse_en_France", lu: 2026-12-19}
+wp-lille: {titre: "Lille Lacrosse", editeur: Wikipédia, url: "https://fr.wikipedia.org/wiki/Lille_Lacrosse", lu: 2026-12-19}
+wp-euro2026: {titre: "2026 European Sixes Lacrosse Championships", editeur: Wikipédia (en), url: "https://en.wikipedia.org/wiki/2026_European_Sixes_Lacrosse_Championships", lu: 2026-12-19}
+wp-monde2010: {titre: "2010 World Lacrosse Championship", editeur: Wikipédia (en), url: "https://en.wikipedia.org/wiki/2010_World_Lacrosse_Championship", lu: 2026-12-19}
+afl-heritage: {titre: "Équipes d'Heritage", editeur: France Lacrosse, url: "https://francelacrosse.org/equipes-heritage", lu: 2026-12-19}
+wp-championnat: {titre: "Championnat de France de crosse", editeur: Wikipédia, url: "https://fr.wikipedia.org/wiki/Championnat_de_France_de_crosse", lu: 2026-12-19}
+wp-france-2025: {titre: "Crosse en France, version d'avril 2025", editeur: Wikipédia, url: "https://fr.wikipedia.org/w/index.php?title=Crosse_en_France&action=history", lu: 2026-12-19, note: "Passage présent dans une ancienne version de l'article."}

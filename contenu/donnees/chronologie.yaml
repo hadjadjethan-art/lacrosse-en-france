@@ -1,0 +1,17 @@
+# Les déclarations d'associations sont ajoutées automatiquement depuis associations.csv.
+- {date: "1903-03-28", quand: "28 mars 1903", texte: "La revue La Vie au grand air présente le « lacross » à ses lecteurs sur plusieurs pages. [s:bnf]"}
+- {date: "1913-03-21", quand: "21 mars 1913", texte: "Des joueurs anglais font une démonstration de crosse canadienne au Parc des Princes, à Paris. [s:bnf]"}
+- {date: "2006-12-01", quand: "2006", texte: "Le lacrosse débute à Lille, dans une section de roller. [s:lille] La presse orléanaise situe la naissance du club fin 2006. [s:ici-orleans-2024]"}
+- {date: "2007-01-01", quand: "2007", texte: "Un étudiant allemand lance le jeu à Paris, selon l'entraîneur national interrogé en 2010. [s:laxallstars]"}
+- {date: "2008-08-01", quand: "Été 2008", texte: "Première compétition internationale de l'équipe de France, au championnat d'Europe, et première victoire en match officiel. [s:laxallstars]"}
+- {date: "2010-07-15", quand: "Juillet 2010", texte: "Première participation au championnat du monde, à Manchester. La France finit 27e. [s:wp-monde2010] [c]"}
+- {date: "2013-01-01", quand: "2010, 2013 ou 2018", texte: "Le premier championnat de France n'a pas de date admise par tous. Lille revendique un titre en 2010 [s:lille], Wikipédia place la première édition en 2013 [s:wp-france] et Orléans appelle « premier » celui de juin 2018. [s:orleans-2018] [x]"}
+- {date: "2018-06-09", quand: "9 et 10 juin 2018", texte: "Orléans reçoit Lille et Bourges pour un championnat de France à trois équipes. [s:orleans-2018]"}
+- {date: "2023-06-21", quand: "2023", texte: "La France se classe 18e du championnat du monde, son meilleur résultat. [s:afl-equipes]"}
+- {date: "2023-10-16", quand: "Octobre 2023", texte: "Le lacrosse est admis au programme des Jeux olympiques de Los Angeles 2028, en version sixes. [s:afl-apropos]"}
+- {date: "2024-10-05", quand: "5 et 6 octobre 2024", texte: "Le championnat de France 2024-25 débute à Orléans. [s:depeche]"}
+- {date: "2025-03-05", quand: "5 mars 2025", texte: "Première équipe de France féminine, en sixes, à Faro (Portugal). [s:afl-equipes] Elle s'incline 27-2 contre la Pologne le premier jour. [s:wl-wesq]"}
+- {date: "2025-05-01", quand: "Mai 2025", texte: "Première équipe de France masculine de box, au tournoi E-Box de Prague. [s:afl-equipes] [s:orleans-site]"}
+- {date: "2025-06-30", quand: "Saison 2024-25", texte: "Les Mariners de Saint-Médard-en-Jalles sont champions de France. [s:ici-gironde]"}
+- {date: "2026-06-07", quand: "6 et 7 juin 2026", texte: "Orléans accueille les finales du championnat de France au stade Jancou. [s:orleans-ville]"}
+- {date: "2026-11-18", quand: "Novembre 2026", texte: "Championnat d'Europe de sixes à Salou (Espagne) : la France est 17e chez les hommes et 12e chez les femmes. [s:wp-euro2026] [c]"}
