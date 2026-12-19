@@ -90,7 +90,7 @@ pages = {}
 ajoute = lambda p: pages.__setitem__(p.id, p)
 
 # Pages rédigées
-RUB = {"regles": "Règles", "glossaire": "Repères", "a-propos": "À propos"}
+RUB = {"regles": "Règles", "championnats": "Championnats", "boxmania": "Championnats", "histoire": "Histoire", "anciens": "Clubs", "glossaire": "Repères", "a-propos": "À propos"}
 for f in sorted(P.glob("*.md")):
     _, tete, corps = f.read_text("utf8").split("---\n", 2)
     t = yaml.safe_load(tete)
@@ -124,7 +124,7 @@ for c in CLUBS:
     else: pal = f'<p>{p.balises("Aucun résultat publié dans les sources consultées. [c]")}</p>'
     for b in re.split(r"\n\s*\n", c["histoire"]): p.controle(b, "(histoire) ")
     li = "".join(f'<li><a href="{e(u)}" rel="noopener">{n}</a></li>' for n, u in c["liens"].items()) or "<li>Aucun lien officiel trouvé.</li>"
-    p.corps = (f'<dl class="fiche">{dl}</dl><h2>Histoire</h2>{md(p.balises(c["histoire"]))}<h2>Palmarès</h2>{pal}<h2>Liens officiels</h2><ul class="liens">{li}</ul>'
+    p.corps = (f'<dl class="fiche">{dl}</dl><h2>Histoire</h2>{lien(md(p.balises(c["histoire"])))}<h2>Palmarès</h2>{pal}<h2>Liens officiels</h2><ul class="liens">{li}</ul>'
                f'<aside class="manque"><h2>Ce qu’il reste à trouver</h2><ul>{"".join(f"<li>{q}</li>" for q in c["questions"])}</ul><p>Fiche non relue par le club.</p></aside>')
     ajoute(p)
 
@@ -132,7 +132,7 @@ p = Page("clubs", "Les clubs", "Douze clubs sont listés par France Lacrosse en 
 lignes = "".join(f'<tr><td><a href="club-{c["id"]}.html">{c["ville"]}</a></td><td>{c["nom"]}</td><td>{p.balises(re.split(r" ;", c["creation"])[0])}</td></tr>' for c in CLUBS)
 p.corps = (f'<p>{p.balises("La liste suit celle de France Lacrosse. [s:afl-clubs] Les dates viennent surtout du Journal officiel : elles indiquent la déclaration de l’association, pas toujours le premier entraînement.")}</p>'
            f'<div class="scroll"><table><thead><tr><th>Ville</th><th>Club</th><th>Création</th></tr></thead><tbody>{lignes}</tbody></table></div>'
-           '<p>D’autres associations ont existé ou existent hors de cette liste : voir <a href="associations.html">toutes les associations déclarées</a>.</p>')
+           '<p>D’autres associations ont existé ou existent hors de cette liste : voir <a href="anciens-clubs.html">les anciens clubs et autres groupes</a> ou <a href="associations.html">toutes les associations déclarées</a>.</p>')
 ajoute(p)
 
 # Registre complet
@@ -148,7 +148,7 @@ p.corps = (f'<p>{len([a for a in ASSO if a["type"]=="Création"])} créations et
 ajoute(p)
 
 # Chronologie
-p = Page("chronologie", "Chronologie", "Du Parc des Princes en 1913 à l’Europe de 2026, les dates vérifiées et celles qui font débat.", "Repères")
+p = Page("chronologie", "Chronologie", "Du Parc des Princes en 1913 à l’Europe de 2026, les dates vérifiées et celles qui font débat.", "Histoire")
 evts = [dict(x, date=str(x["date"])) for x in CHRONO]
 for x in evts: p.controle(x["texte"], "(chronologie) ")
 evts += [dict(date=str(a["declaration"]), quand=jour(a["declaration"]), texte=f'{"Déclaration" if a["type"]=="Création" else "Dissolution"} de l’association {e(a["titre"])}, à {e(a["commune"])}. [jo:{a["annonce"]}]', petit=True) for a in ASSO]
@@ -165,25 +165,29 @@ ac = Page("index", NOM, "L’encyclopédie libre et sourcée du lacrosse frança
 ac.corps = (f'<section class="hero"><div><h1>Lacrosse en France</h1><p>Règles, clubs, palmarès : ce que l’on sait, d’où on le tient, et ce qui reste à confirmer.</p></div>{terrain()}</section>'
   '<section class="portes"><a href="regles.html"><h2>Comprendre le jeu</h2><p>Sixes, field, box, et les règles propres au championnat de France.</p></a>'
   '<a href="clubs.html"><h2>Trouver un club</h2><p>Douze fiches bâties sur le même modèle, d’Angers à Troyes.</p></a>'
-  '<a href="championnats.html"><h2>Suivre le championnat</h2><p>Le palmarès depuis 2010, et les saisons dont on ne sait rien.</p></a>'
-  '<a href="chronologie.html"><h2>Remonter le temps</h2><p>Une démonstration au Parc des Princes en 1913, puis le vrai départ à Lille en 2006.</p></a></section>'
-  '<section class="avenir"><h2>En préparation</h2><p>Les équipes de France et l’histoire complète. Il manque encore des documents, surtout pour la période 2010 à 2024.</p><p><a href="a-propos.html">Comment les faits sont vérifiés</a></p></section>')
+  '<a href="championnats.html"><h2>Suivre le championnat</h2><p>Le palmarès depuis 2013, et les saisons dont on ne sait rien.</p></a>'
+  '<a href="equipes.html"><h2>Suivre les Bleus</h2><p>Dix-huit ans de tournois, adversaire par adversaire.</p></a>'
+  '<a href="histoire.html"><h2>Remonter le temps</h2><p>Une démonstration au Parc des Princes en 1913, puis le vrai départ à Lille en 2006.</p></a>'
+  '<a href="anciens-clubs.html"><h2>Retrouver un ancien club</h2><p>Haveurs, Squales, Bûcherons : les équipes qui ont compté.</p></a></section>'
+  '<section class="avenir"><h2>Aidez à compléter</h2><p>Il manque surtout des documents sur les années 2015 à 2023 : résultats, photos, souvenirs de joueurs.</p><p><a href="a-propos.html">Comment les faits sont vérifiés</a></p></section>')
 ajoute(ac)
 
 if erreurs:
     print("CONSTRUCTION ARRÊTÉE"); print(*erreurs, sep="\n"); sys.exit(1)
 
 CSS = (ICI / "statique/style.css").read_text("utf8")
-NAV = [("regles","Règles"),("clubs","Clubs"),("championnats","Championnats"),("chronologie","Chronologie"),("glossaire","Glossaire"),("a-propos","À propos")]
-SOUS = {"Règles": [("regles","Vue d’ensemble"),("regles-sixes","Sixes"),("regles-afl","Règles AFL"),("regles-equipement","Équipement"),("regles-field-box","Field et box")]}
+NAV = [("regles","Règles"),("clubs","Clubs"),("championnats","Championnats"),("equipes","Équipes de France"),("histoire","Histoire"),("glossaire","Glossaire"),("a-propos","À propos")]
+SOUS = {"Règles": [("regles","Vue d’ensemble"),("regles-sixes","Sixes"),("regles-afl","Règles AFL"),("regles-equipement","Équipement"),("regles-field-box","Field et box")],
+        "Championnats": [("championnats","Championnat de France"),("boxmania","Boxmania")], "Histoire": [("histoire","Récit"),("chronologie","Chronologie")]}
+RACINE = {"Règles": "regles", "Clubs": "clubs", "Championnats": "championnats", "Histoire": "histoire"}
 def article(p):
     if p.id == "index": return p.corps
     sous = SOUS.get(p.rubrique); s = ""
-    if sous: s = '<nav class="sous scroll" aria-label="Règles">' + "".join(f'<a href="{i}.html"{" aria-current=page" if i==p.id else ""}>{n}</a>' for i,n in sous) + "</nav>"
-    elif p.id.startswith("club-") or p.id == "associations": s = '<nav class="sous scroll"><a href="clubs.html">Tous les clubs</a></nav>'
+    if sous: s = '<nav class="sous scroll" aria-label="Dans cette rubrique">' + "".join(f'<a href="{i}.html"{" aria-current=page" if i==p.id else ""}>{n}</a>' for i,n in sous) + "</nav>"
+    elif p.id.startswith("club-") or p.id in ("associations", "anciens-clubs"): s = '<nav class="sous scroll"><a href="clubs.html">Tous les clubs</a></nav>'
     return f'<article>{s}<h1>{p.titre}</h1><p class="chapo">{p.resume}</p>{p.corps}{p.sources()}</article>'
 def entete(pid, rub):
-    cur = {"Règles":"regles","Clubs":"clubs"}.get(rub, pid)
+    cur = RACINE.get(rub, pid)
     return (f'<header class="tete"><a class="marque" href="index.html">{NOM}</a><nav class="scroll" aria-label="Rubriques">' +
             "".join(f'<a href="{i}.html"{" aria-current=page" if i==cur else ""}>{n}</a>' for i,n in NAV) + "</nav></header>")
 PIED = '<footer><p>Projet personnel et bénévole, indépendant de l’AFL et des clubs. <a href="a-propos.html">Méthode et lien d’intérêt</a></p></footer>'
@@ -198,7 +202,7 @@ for p in pages.values():
 # Aperçu : toutes les pages dans un seul fichier, navigation par ancre
 ap = ICI / "apercu"; shutil.rmtree(ap, ignore_errors=True); ap.mkdir(); shutil.copytree(ICI / "statique", ap, dirs_exist_ok=True)
 anc = lambda h: re.sub(r'href="([a-z0-9-]+)\.html"', lambda m: f'href="#{m[1] if m[1]!="index" else "accueil"}"', h)
-corps = "".join(f'<div class="vue" id="v-{p.id}" data-t="{e(p.titre)}" data-r="{dict(zip(("Règles","Clubs"),("regles","clubs"))).get(p.rubrique,p.id)}"{"" if p.id=="index" else " hidden"}>{article(p)}</div>' for p in pages.values())
+corps = "".join(f'<div class="vue" id="v-{p.id}" data-t="{e(p.titre)}" data-r="{RACINE.get(p.rubrique,p.id)}"{"" if p.id=="index" else " hidden"}>{article(p)}</div>' for p in pages.values())
 JS = """{const go=()=>{const k=location.hash.slice(1)||'accueil',v=document.getElementById('v-'+(k==='accueil'?'index':k));if(!v)return;
 document.querySelectorAll('.vue').forEach(x=>x.hidden=x!==v);document.querySelectorAll('.tete nav a').forEach(a=>{a.hash.slice(1)===v.dataset.r?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});scrollTo(0,0)};
 addEventListener('hashchange',go);go()}"""

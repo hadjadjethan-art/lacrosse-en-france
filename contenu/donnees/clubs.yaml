@@ -37,7 +37,7 @@
 
     Champions de France 2024-25, les Mariners lancent à la rentrée 2025 une section féminine, alliée à Toulouse pour jouer. [s:ici-gironde]
 
-    Une autre association, les Squales du Lacrosse Médoc, existait déjà en Gironde : elle a été déclarée à Gaillan-en-Médoc en 2012. [jo:201200370566]
+    Une autre association, les Squales du Lacrosse Médoc, existait déjà en Gironde : elle a été déclarée à Gaillan-en-Médoc en 2012 [jo:201200370566] et figurait sur la liste fédérale de 2014. [s:afl14-clubs]
   liens: {HelloAsso: "https://www.helloasso.com/associations/smj-lacrosse"}
   questions:
     - "Y a-t-il un lien entre les Squales du Médoc (2012) et les Mariners (2020) ?"
@@ -96,10 +96,16 @@
   pratique: "Box, field et sixes ; sections hommes, femmes et junior mixte dès 10 ans [s:lille]"
   lieu: "[c]"
   palmares:
-    - ["2010", Championnat de France, "Vainqueur", "[s:lille] [club]"]
-    - ["2010", Boxmania, "Vainqueur", "[s:lille] [club]"]
-    - ["2011, 2012, 2017, 2018", Ligue belge, "2e", "[s:lille] [club]"]
-    - ["2013", Championnat de France, "Vainqueur, en entente avec Valenciennes", "[s:wp-france] [c]"]
+    - ["2009", Boxmania, "2e", "[s:box-hist]"]
+    - ["2010", Boxmania, "Vainqueur", "[s:box-2010]"]
+    - ["2010", Coupe de Belgique, "2e", "[s:lille13-palmares] [club]"]
+    - ["2010", Championnat de France, "Titre revendiqué, démenti par les documents d'époque", "[s:lille] [s:lille13-palmares] [x]"]
+    - ["2011", Ligue belge, "2e", "[s:lille13-palmares] [club]"]
+    - ["2011", "Bbox, tournoi de box en Belgique", "Vainqueur", "[s:lille13-palmares] [s:lille11-saison]"]
+    - ["2011", Boxmania, "3e", "[s:lille13-palmares] [club]"]
+    - ["2012", Ligue belge, "3e selon le site de 2013, 2e selon l'actuel", "[s:lille13-palmares] [s:lille] [x]"]
+    - ["2013", Championnat de France, "Champion, en entente avec Valenciennes", "[s:lille13-champions]"]
+    - ["2017, 2018", Ligue belge, "2e", "[s:lille] [club]"]
     - ["2019", Boxmania, "2e", "[s:lille] [club]"]
     - ["2019", Coupe de Belgique, "3e", "[s:lille] [club]"]
     - ["2020", Ligue de box franco-belge, "2e", "[s:lille] [club]"]
@@ -107,28 +113,30 @@
     - ["2025", Championnat de France sixes, "3e", "[s:lille] [club]"]
     - ["2025", Alps Sixes Open, "Vainqueur, équipe mixée", "[s:lille] [club]"]
   histoire: |
-    Le lacrosse se joue à Lille depuis 2006, d'abord dans une section du club Lille Métropole Roller. [s:lille] France Lacrosse retient la même année. [s:afl-clubs] L'équipe s'appelle alors les Spartiates. [s:wp-lille] [c]
+    Des amis découvrent le jeu en 2006 au salon Vital'Sport de Décathlon. La fédération européenne leur envoie dix crosses, dix casques et dix paires de gants. [s:lille13-histoire] Le groupe joue d'abord dans une section du club Lille Métropole Roller [s:lille], sous le nom de Spartiates et à la Halle de Glisse. [s:lille13-histoire]
+
+    À partir de 2010, l'équipe s'inscrit aux compétitions belges, faute d'adversaires en France. [s:lille13-histoire] Elle gagne avec Valenciennes le premier championnat de France, en 2013. [s:lille13-champions]
 
     En 2018, la section devient une association à part entière. [s:lille] [jo:201800320868]
 
-    Le club joue principalement en Belgique et organise deux tournois de box, le Boxmania et le She-Boxmania. [s:lille]
+    Le club organise deux tournois de box, [le Boxmania](boxmania) et le She-Boxmania. [s:lille]
   liens: {Site: "https://www.lille-metropole-lacrosse.com", Instagram: "https://www.instagram.com/lille_lacrosse/"}
   questions:
-    - "Le club cite un titre de champion de France en 2010, Wikipédia en 2013 : deux compétitions différentes ou une erreur de date ?"
+    - "D'où vient le titre de champion de France 2010 cité par le club, absent de son palmarès de 2013 ?"
     - "Date du passage du nom Spartiates à Wild Seagulls."
 
 - id: lyon
   ville: Lyon
   nom: Lyon Lacrosse
   officiel: "Lyon Lacrosse [jo:201400451050]"
-  creation: "Déclaré le 26 octobre 2014 [jo:201400451050] ; Wikipédia donne 2010 et 2018 [s:wp-france] [x]"
+  creation: "Déclaré le 26 octobre 2014 [jo:201400451050] ; la fédération indiquait 2010 [s:afl14-clubs] et Wikipédia donne aussi 2018 [s:wp-france] [x]"
   embleme: "Les Lions [s:orleans-site]"
   couleurs: "[c]"
   pratique: "Lacrosse féminin, masculin et box [s:lyon-insta] [club]"
   lieu: "[c]"
   palmares: []
   histoire: |
-    En 2010, l'entraîneur de l'équipe de France cite Lyon parmi les équipes en cours de formation. [s:laxallstars] L'association Lyon Lacrosse est déclarée le 26 octobre 2014. [jo:201400451050]
+    En 2010, l'entraîneur de l'équipe de France cite Lyon parmi les équipes en cours de formation. [s:laxallstars] Des Lyonnais participent au rassemblement national de Suresnes au printemps 2011. [s:lille11-paris] L'association Lyon Lacrosse est déclarée le 26 octobre 2014. [jo:201400451050]
 
     Peu après, faute de joueurs en nombre suffisant de part et d'autre, Lyon et Orléans s'associent pour disputer le championnat de France. [s:f3-orleans]
   liens: {Instagram: "https://www.instagram.com/lyonlacrosse/"}
@@ -169,7 +177,7 @@
     - [2024-25, Championnat de France sixes, "4e", "[t:Ethan Hadjadj, décembre 2026]"]
     - ["2025-26", Championnat de France sixes, "Éliminé par Lille avant le dernier carré", "[s:ici-orleans-bilan]"]
   histoire: |
-    Philip Grégoire découvre le sport dans le film American Pie, joue avec un collègue, puis fonde les Dragons à Saint-Denis-en-Val. [s:f3-orleans] L'association est déclarée le 12 août 2014. [jo:201400340604] Trop peu nombreux, les joueurs s'associent à Lyon pour leurs premiers championnats. [s:f3-orleans]
+    Philip Grégoire découvre le sport dans le film American Pie, s'entraîne à la pause de midi avec un ami, Gilles [s:afl14-orleans], puis fonde les Dragons à Saint-Denis-en-Val. [s:f3-orleans] L'association est déclarée le 12 août 2014. [jo:201400340604] Trop peu nombreux, les joueurs s'associent à Lyon pour leurs premiers championnats. [s:f3-orleans]
 
     Le club devient ensuite une section de l'ASPTT Orléans. [s:orleans-dragons]
 
@@ -190,18 +198,26 @@
   pratique: "Deux équipes masculines, une équipe féminine [s:paris] [club]"
   lieu: "Stade Pershing, bois de Vincennes [s:paris]"
   palmares:
+    - ["2009", Boxmania, "Vainqueur, Paris Psychos", "[s:box-hist]"]
+    - ["2010", Boxmania, "4e", "[s:box-2010]"]
+    - ["2013", Championnat de France, "3e", "[s:lille13-champions]"]
+    - ["2014", Championnat de France, "1er après deux journées sur trois, rang final inconnu", "[s:afl14-edition]"]
     - [2024-25, Championnat de France sixes, "5e", "[s:paris] [club]"]
     - [2025-26, Championnat de France sixes, "Champion, équipe 1", "[s:paris] [club]"]
     - [2025-26, Championnat de France sixes, "6e, équipe 2", "[s:paris] [club]"]
   histoire: |
-    Le lacrosse apparaît à Paris vers 2007, à l'initiative d'un étudiant allemand selon l'entraîneur national de l'époque. [s:laxallstars] Une première association Paris Lacrosse est déclarée le 24 novembre 2008. [jo:200800521361]
+    Un site parisien présente le jeu dès novembre 2006. [s:paris-2007] L'entraîneur national de 2010 en attribue le lancement à un étudiant allemand. [s:laxallstars] En février 2007, l'équipe s'entraîne au bois de Vincennes et joue son premier tournoi à Lille. [s:paris-2007]
+
+    L'équipe s'appelle les Psychos vers 2010 et s'entraîne à Suresnes. [s:lille11-paris] La liste fédérale de 2014 donne d'autres noms : Mercenaires pour les hommes, Révolution pour les femmes. [s:afl14-clubs]
+
+    Une première association Paris Lacrosse est déclarée le 24 novembre 2008. [jo:200800521361]
 
     Deux autres suivent dans l'ouest parisien : Phoenix Lacrosse à Viroflay, de 2016 à 2020 [jo:201600441603] [jo:202000321335], et Paris Phoenix Lacrosse à Suresnes en 2019. [jo:201900181407]
 
     L'association actuelle est déclarée le 15 août 2024. [jo:202400340611]
   liens: {Site: "https://www.parislacrosse.fr/", Instagram: "https://www.instagram.com/paris_lacrosse/"}
   questions:
-    - "Quel lien entre les associations de 2008, 2016, 2019 et 2024 ? À demander aux anciens, pas au bureau actuel."
+    - "Quel lien entre les associations de 2008, 2016, 2019 et 2024, et quand le nom Phoenix apparaît-il ? À demander aux anciens, pas au bureau actuel."
     - "Une source indépendante du club pour le titre 2025-26."
 
 - id: pau
