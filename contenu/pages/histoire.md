@@ -52,4 +52,4 @@ Une ligue de box franco-belge démarre en 2020. [s:clermont-fbbl] Des clubs se d
 
 En octobre 2023, le sixes entre au programme des Jeux de Los Angeles 2028. [s:afl-apropos] L'association change de président en mars 2024, Paul Maître succédant à François Labbé. [s:wp-france] [c]
 
-En juillet 2024 se joue le premier match entièrement féminin. [s:ablock] La saison 2024-25 voit naître le championnat de France de sixes. [t:Ethan Hadjadj, décembre 2026] La première équipe de France féminine joue en mars 2025. [s:afl-equipes] De nouveaux clubs apparaissent à Pau, Nantes, Bourges et Troyes en 2025 et 2026. [s:afl-clubs]
+En juillet 2024 se joue le premier match entièrement féminin. [s:ablock] La saison 2024-25 voit naître le championnat de France de sixes. [s:depeche] La première équipe de France féminine joue en mars 2025. [s:afl-equipes] De nouveaux clubs apparaissent à Pau, Nantes, Bourges et Troyes en 2025 et 2026. [s:afl-clubs]

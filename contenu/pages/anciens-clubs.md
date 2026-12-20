@@ -64,7 +64,7 @@ Charles James commence seul dans son garage, puis fonde le club avec des amis. [
 
 ## Comminges, le Naaki
 
-Déclaré en novembre 2021 à Miramont-de-Comminges [jo:202100460344], le Naaki termine septième du championnat 2024-25. [t:Ethan Hadjadj, décembre 2026] L'équipe s'entraîne au stade de football de Miramont et lance une cagnotte pour payer ses déplacements. [s:naaki-2024] Sa dissolution est déclarée le 24 novembre 2026. [jo:202600480906]
+Déclaré en novembre 2021 à Miramont-de-Comminges [jo:202100460344], le Naaki affronte des équipes françaises à Bordeaux en juillet 2024. [s:depeche] L'équipe s'entraîne au stade de football de Miramont et lance une cagnotte pour payer ses déplacements. [s:naaki-2024] Sa dissolution est déclarée le 24 novembre 2026. [jo:202600480906]
 
 ## Velay
 

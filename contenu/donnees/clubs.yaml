@@ -59,8 +59,7 @@
   embleme: "Les Bouquetins [s:gremag]"
   pratique: "Entraînement mixte, à partir de 15 ans [s:isere-grenoble]"
   lieu: "Stade Bachelard, Grenoble [s:isere-grenoble]"
-  palmares:
-    - [2024-25, Championnat de France sixes, "6e", "[t:Ethan Hadjadj, décembre 2026]"]
+  palmares: []
   histoire: |
     Le club est fondé en 2021 par deux passionnés [s:gml] et déclaré le 22 octobre de la même année. [jo:202100440799]
 
@@ -143,7 +142,6 @@
   lieu: "Stade Fernand-Sauget, Saint-Cyr-en-Val [s:orleans-site]"
   palmares:
     - ["2018", "Championnat de France (field), à Orléans", "Une victoire, une défaite", "[s:orleans-2018]"]
-    - [2024-25, Championnat de France sixes, "4e", "[t:Ethan Hadjadj, décembre 2026]"]
     - ["2025-26", Championnat de France sixes, "Éliminé par Lille avant le dernier carré", "[s:ici-orleans-bilan]"]
   histoire: |
     Philip Grégoire découvre le sport dans le film American Pie, s'entraîne à la pause de midi avec un ami, Gilles [s:afl14-orleans], puis fonde les Dragons à Saint-Denis-en-Val. [s:f3-orleans] L'association est déclarée le 12 août 2014. [jo:201400340604] Trop peu nombreux, les joueurs s'associent à Lyon pour leurs premiers championnats. [s:f3-orleans]
@@ -202,7 +200,7 @@
   embleme: "Oie grise, les Grey Geese [s:wp-france] [s:orleans-site]"
   lieu: "Le jeudi soir [s:toulouse-insta]"
   palmares:
-    - [2024-25, Championnat de France sixes, "2e", "[s:toulouse-insta] [t:Ethan Hadjadj, décembre 2026]"]
+    - [2024-25, Championnat de France sixes, "2e", "[s:toulouse-insta] [club]"]
   histoire: |
     L'association est déclarée le 18 avril 2023 pour faire connaître le lacrosse au grand public. [jo:202300180568] Le club dit vouloir développer la pratique à Toulouse et dans sa région. [s:toulouse-helloasso]
   liens: {Liens: "https://linktr.ee/toulouselacrosse"}

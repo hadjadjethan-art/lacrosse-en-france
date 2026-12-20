@@ -2,7 +2,7 @@
 titre: Les championnats
 resume: Le sixes depuis 2024-25, et les championnats de field des années 2010.
 ---
-Deux époques se suivent sans se confondre. Le championnat de France actuel se joue en sixes et démarre avec la saison 2024-25. Ceux des années 2010 se jouaient en field, avec une organisation plus légère. [t:Ethan Hadjadj, décembre 2026]
+Deux époques se suivent sans se confondre. Le championnat de France actuel se joue en sixes et démarre avec la saison 2024-25. [s:depeche] Ceux des années 2010 se jouaient en field, entre trois ou quatre équipes. [s:lille13-champions] [s:afl14-edition] [s:orleans-2018]
 
 ## Palmarès du sixes
 
@@ -13,20 +13,14 @@ Deux époques se suivent sans se confondre. Le championnat de France actuel se j
 
 ## Saison 2024-25
 
-C'est la première saison du championnat de France de sixes. [t:Ethan Hadjadj, décembre 2026]
+En août 2024, l'association indique qu'il n'existe pas de championnat de France. [s:afl24-clubs] Elle en met un en place pour cette saison. [s:depeche]
 
-| Rang | Équipe | Source |
+| Rang | Équipe | Repères |
 | --- | --- | --- |
-| 1 | Bordeaux | [s:ici-gironde] |
-| 2 | Toulouse | [t:Ethan Hadjadj, décembre 2026] |
-| 3 | Lille | [s:lille] [t:Ethan Hadjadj, décembre 2026] |
-| 4 | Orléans | [t:Ethan Hadjadj, décembre 2026] |
-| 5 | Paris | [s:paris] [t:Ethan Hadjadj, décembre 2026] |
-| 6 | Grenoble | [t:Ethan Hadjadj, décembre 2026] |
-| 7 | Naaki Comminges | [t:Ethan Hadjadj, décembre 2026] |
-| 8 | Montpellier | [t:Ethan Hadjadj, décembre 2026] |
-
-Ce classement vient de l'éditeur du site, par ailleurs vice-président de Paris Lacrosse. Les rangs de Bordeaux, Lille et Paris concordent avec des sources publiées. [t:Ethan Hadjadj, décembre 2026]
+| 1 | Bordeaux | Titre confirmé par la presse [s:ici-gironde] |
+| 2 | Toulouse | [s:toulouse-insta] [club] |
+| 3 | Lille | [s:lille] [club] |
+| 5 | Paris | [s:paris] [club] |
 
 ## Saison 2025-26
 
