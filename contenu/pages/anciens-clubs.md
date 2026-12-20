@@ -6,31 +6,33 @@ Vingt-trois équipes ont joué, ou se sont déclarées, hors de la liste actuell
 
 ## Vue d'ensemble
 
-| Ville | Nom | Repères |
-| --- | --- | --- |
-| Amiens | Amiens Lacrosse | Déclaré en octobre 2024 [jo:202400441828] |
-| Besançon | La Meute de l'Est | Fondé en 2017 [s:besancon-2019], reconnu en 2019 [s:afl19-clubs] |
-| Bourges | Bourges Lacrosse, premier du nom | Déclaré en octobre 2016 [jo:201600440297] |
-| Briançon | Bûcherons Haut Alpins | Créé en 2012 [s:afl14-clubs] |
-| Brioude et Le Puy | Lacrosse Velay | Déclaré en août 2021 [jo:202100340525] |
-| Caen | Vikings Lacrosse Caen | 2024 [jo:202400350156] à 2026 [jo:202600400381] |
-| Chanas et Sablons | Union Rhodanienne de Lacrosse | Déclarée en 2023 [jo:202300130860], membre d'Isère Lacrosse [s:isere-union] |
-| Clermont-Ferrand | Clermont Lacrosse | Projet de 2015, relancé en 2020 [s:clermont-2021] |
-| Cosne-Cours-sur-Loire | Cosne Lacrosse | Déclaré en novembre 2012 [jo:201200460967] |
-| Gaillan-en-Médoc | Squales du Lacrosse Médoc | Déclarés en août 2012 [jo:201200370566] |
-| Le Grand-Lemps | Terres Froides Lacrosse | Lancé en 2024 au sein d'Isère Lacrosse [s:gml] |
-| Marseille | Marseille Lacrosse | 2015 [jo:201500180185] à 2017 [jo:201700490177] |
-| Miramont-de-Comminges | Naaki Lacrosse Comminges | 2021 [jo:202100460344] à 2026 [jo:202600480906] |
-| Montpellier | Montpellier Lacrosse | 2024 [jo:202400360587] à 2026 [jo:202600171029] |
-| Nevers | Nevers Lacrosse Club | Déclaré en juillet 2009 [jo:200900311073] |
-| Paris et Suresnes | Paris Lacrosse, premier du nom | Actif dès 2006 [s:paris-2007], déclaré en 2008 [jo:200800521361] |
-| Reims | Reims Lacrosse | Reconnu en 2019 [s:afl19-clubs] |
-| Roanne | Roanne Lacrosse, LAX 42 | Déclaré en août 2012 [jo:201200360477] |
-| Suresnes | Paris Phoenix Lacrosse | Déclaré en avril 2019 [jo:201900181407] |
-| Taninges | Comets Club de Lacrosse | Déclaré en avril 2025 [jo:202500191412] |
-| Valbonne | Riviera Lacrosse | Déclaré en octobre 2024 [jo:202400440054] |
-| Valenciennes et Condé-sur-l'Escaut | Haveurs Hainaut Lacrosse | Déclarés en mai 2011 [jo:201100221147] |
-| Viroflay | Phoenix Lacrosse | 2016 [jo:201600441603] à 2020 [jo:202000321335] |
+**Dissous :** la dissolution est parue au Journal officiel. **Inactif :** aucune dissolution publiée, mais aucun signe de vie depuis plus d'un an dans la presse, sur le web, sur les réseaux ou sur le site de France Lacrosse. [s:afl-clubs] **Actif :** signe de vie public depuis moins d'un an. Statuts vérifiés le 20 décembre 2026.
+
+| Ville | Nom | Statut | Repères |
+| --- | --- | --- | --- |
+| Amiens | Amiens Lacrosse | Inactif | Déclaré en octobre 2024 [jo:202400441828] |
+| Besançon | La Meute de l'Est | Inactif | Fondé en 2017 [s:besancon-2019], reconnu en 2019 [s:afl19-clubs] |
+| Bourges | Bourges Lacrosse, premier du nom | Inactif | Déclaré en octobre 2016 [jo:201600440297] |
+| Briançon | Bûcherons Haut Alpins | Inactif | Créé en 2012 [s:afl14-clubs] |
+| Brioude et Le Puy | Lacrosse Velay | Inactif | Déclaré en août 2021 [jo:202100340525] |
+| Caen | Vikings Lacrosse Caen | Dissous | 2024 [jo:202400350156] à 2026 [jo:202600400381] |
+| Chanas et Sablons | Union Rhodanienne de Lacrosse | Actif | Déclarée en 2023 [jo:202300130860], en relance en septembre 2026 [s:isere-union] |
+| Clermont-Ferrand | Clermont Lacrosse | Inactif | Projet de 2015, relancé en 2020 [s:clermont-2021] |
+| Cosne-Cours-sur-Loire | Cosne Lacrosse | Inactif | Déclaré en novembre 2012 [jo:201200460967] |
+| Gaillan-en-Médoc | Squales du Lacrosse Médoc | Inactif | Déclarés en août 2012 [jo:201200370566] |
+| Le Grand-Lemps | Terres Froides Lacrosse | Actif | Lancé en 2024 au sein d'Isère Lacrosse [s:gml], entraînements le mercredi [s:isere-terres] |
+| Marseille | Marseille Lacrosse | Dissous | 2015 [jo:201500180185] à 2017 [jo:201700490177] |
+| Miramont-de-Comminges | Naaki Lacrosse Comminges | Dissous | 2021 [jo:202100460344] à 2026 [jo:202600480906] |
+| Montpellier | Montpellier Lacrosse | Dissous | 2024 [jo:202400360587] à 2026 [jo:202600171029] |
+| Nevers | Nevers Lacrosse Club | Inactif | Déclaré en juillet 2009 [jo:200900311073] |
+| Paris et Suresnes | Paris Lacrosse, premier du nom | Inactif | Actif dès 2006 [s:paris-2007], déclaré en 2008 [jo:200800521361] |
+| Reims | Reims Lacrosse | Inactif | Reconnu en 2019 [s:afl19-clubs] |
+| Roanne | Roanne Lacrosse, LAX 42 | Inactif | Déclaré en août 2012 [jo:201200360477] |
+| Suresnes | Paris Phoenix Lacrosse | Inactif | Déclaré en avril 2019 [jo:201900181407] |
+| Taninges | Comets Club de Lacrosse | Inactif | Déclaré en avril 2025 [jo:202500191412] |
+| Valbonne | Riviera Lacrosse | Inactif | Déclaré en octobre 2024 [jo:202400440054] |
+| Valenciennes et Condé-sur-l'Escaut | Haveurs Hainaut Lacrosse | Inactif | Déclarés en mai 2011 [jo:201100221147] |
+| Viroflay | Phoenix Lacrosse | Dissous | 2016 [jo:201600441603] à 2020 [jo:202000321335] |
 
 ## Paris avant 2024
 
@@ -91,7 +93,11 @@ Fondé en 2017, le club compte six joueurs dans ses débuts et accueille hommes,
 
 ## Clermont-Ferrand
 
-Le projet naît en 2015 avec Thomas Estevez et Simon Brossier, ancien international français. Mis en sommeil par leur départ, il repart en 2020 et réunit une dizaine de joueurs. [s:clermont-2021] L'association est déclarée en mars 2021. [jo:202100101199]
+Le projet naît en 2015 avec Thomas Estevez et Simon Brossier, ancien international français. Mis en sommeil par leur départ, il repart en 2020 et réunit une dizaine de joueurs. [s:clermont-2021] L'association est déclarée en mars 2021. [jo:202100101199] Le club se met à l'arrêt pour la saison 2023-24. [s:clermont-arret]
+
+## Isère, l'Union Rhodanienne
+
+L'équipe naît à Chanas et forme le premier club de lacrosse du département. Elle s'entraîne ensuite à Saint-Maurice-l'Exil jusqu'en 2024. Son site la présente en relance en septembre 2026. [s:isere-union] [club]
 
 ## Caen, les Vikings
 

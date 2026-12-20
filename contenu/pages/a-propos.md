@@ -25,6 +25,8 @@ Ethan Hadjadj est vice-président de Paris Lacrosse. Pour que cela ne pèse pas 
 
 Seuls les faits accomplis sont repris : un projet, un calendrier ou une intention n'entre pas dans l'encyclopédie.
 
+Un club est dit inactif quand aucune dissolution n'est publiée et qu'il n'a donné aucun signe de vie depuis plus d'un an : ni presse, ni web, ni réseaux, ni site de France Lacrosse.
+
 Quand rien n'a été trouvé sur un sujet, la rubrique n'apparaît pas. Les fiches n'ont pas encore été relues par les clubs.
 
 Wikipédia sert de piste. Un fait qui ne repose que sur elle porte la mention « À confirmer ».

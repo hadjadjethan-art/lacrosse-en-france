@@ -143,7 +143,7 @@ lg = ""
 for a in sorted((a for a in ASSO if a["type"] == "Création"), key=lambda a: a["declaration"], reverse=True):
     f = fin.get(a["rna"]) if a["rna"] else None
     lg += f'<tr><td>{e(a["titre"])}</td><td>{e(a["commune"] or "")}</td><td>{p.balises(jour(a["declaration"]) + " [jo:%s]" % a["annonce"])}</td><td>{p.balises(jour(f["declaration"]) + " [jo:%s]" % f["annonce"]) if f else ""}</td></tr>'
-p.corps = (f'<p>{len([a for a in ASSO if a["type"]=="Création"])} créations et {len(fin)} dissolutions trouvées en cherchant « lacrosse » dans les annonces. Une association sans dissolution publiée peut très bien ne plus avoir d’activité.</p>'
+p.corps = (f'<p>{len([a for a in ASSO if a["type"]=="Création"])} créations et {len(fin)} dissolutions trouvées en cherchant « lacrosse » dans les annonces. Une association sans dissolution publiée peut être inactive : voir <a href="anciens-clubs.html">le statut de chaque club</a>.</p>'
            f'<div class="scroll"><table><thead><tr><th>Association</th><th>Commune</th><th>Création</th><th>Dissolution</th></tr></thead><tbody>{lg}</tbody></table></div>')
 ajoute(p)
 
