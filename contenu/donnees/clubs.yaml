@@ -60,7 +60,7 @@
 
     Depuis 2024, il côtoie les Terres Froides au sein d'Isère Lacrosse. [s:gml] Ce club voisin, encore en lancement, s'entraîne au Grand-Lemps. [s:isere-terres] Cette association départementale regroupe aussi l'Union Rhodanienne de Lacrosse, dont l'équipe est née à Chanas. [s:isere-union]
 
-    Le club participe au championnat de France et à des tournois à l'étranger, notamment en Italie. [s:gml] [club]
+    Le club participe au championnat de France et à des tournois à l'étranger, notamment en Italie. [s:gml] [club] Il organise l'Alps Sixes Open, un tournoi européen [s:isere-grenoble] gagné en 2025 par une équipe comprenant des Lillois. [s:lille] [club]
   liens: {Site: "https://iserelacrosse.fr/grenoble-lacrosse.html", Instagram: "https://www.instagram.com/grenoblelacrosse/"}
 
 - id: lille
@@ -97,7 +97,9 @@
 
     En 2018, la section devient une association à part entière. [s:lille] [jo:201800320868]
 
-    Le club organise deux tournois de box, [le Boxmania](boxmania) et le She-Boxmania. [s:lille]
+    Pour continuer le field, les Lillois jouent la ligue belge avec les Foxes d'Oupeye, près de Liège. [s:lille-belge] [club]
+
+    Le club organise deux tournois de box, [le Boxmania](boxmania) et, depuis 2025, le She-Boxmania, réservé aux femmes. [s:lille] [s:lille-she]
   liens: {Site: "https://www.lille-metropole-lacrosse.com", Instagram: "https://www.instagram.com/lille_lacrosse/"}
 
 - id: lyon
@@ -112,6 +114,8 @@
     Le 22 mars 2008, Ivan Briel ouvre un blog pour créer une équipe à Lyon. [s:lyon-2008] En 2009, un groupe s'entraîne le dimanche matin. [s:lyon-2009] En 2010, l'entraîneur de l'équipe de France cite Lyon parmi les équipes en cours de formation. [s:laxallstars] Des Lyonnais participent au rassemblement national de Suresnes au printemps 2011. [s:lille11-paris] L'association Lyon Lacrosse est déclarée le 26 octobre 2014. [jo:201400451050]
 
     Peu après, faute de joueurs en nombre suffisant de part et d'autre, Lyon et Orléans s'associent pour disputer le championnat de France. [s:f3-orleans]
+
+    En 2024-25, une entente formée avec un autre club finit 6e du championnat de sixes. [s:lyon-fb] [club]
   liens: {Instagram: "https://www.instagram.com/lyonlacrosse/"}
 
 - id: nantes
@@ -158,6 +162,7 @@
     - [2024-25, Championnat de France sixes, "5e", "[s:paris] [club]"]
     - [2025-26, Championnat de France sixes, "Champion, équipe 1", "[s:paris] [club]"]
     - [2025-26, Championnat de France sixes, "6e, équipe 2", "[s:paris] [club]"]
+    - ["2026", "Tournoi des Midlands", "Vainqueur", "[s:paris] [club]"]
   histoire: |
     Le club actuel est une nouvelle association, déclarée le 15 août 2024. [jo:202400340611] Elle remporte le championnat de France de sixes en 2025-26, sa deuxième saison. [s:paris] [club]
 
@@ -188,6 +193,8 @@
     - [2024-25, Championnat de France sixes, "2e", "[s:toulouse-insta] [club]"]
   histoire: |
     L'association est déclarée le 18 avril 2023 pour faire connaître le lacrosse au grand public. [jo:202300180568] Le club dit vouloir développer la pratique à Toulouse et dans sa région. [s:toulouse-helloasso]
+
+    Il accueille une journée du championnat de France les 17 et 18 janvier 2026. [s:wp-france] [c]
   liens: {Liens: "https://linktr.ee/toulouselacrosse"}
 
 - id: troyes

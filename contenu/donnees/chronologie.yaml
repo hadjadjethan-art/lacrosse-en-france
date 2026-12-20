@@ -11,7 +11,7 @@
 - {date: "2025-05-01", quand: "Mai 2025", texte: "Première équipe de France masculine de box, au tournoi E-Box de Prague. [s:afl-equipes] [s:orleans-site]"}
 - {date: "2025-06-30", quand: "Saison 2024-25", texte: "Les Mariners de Saint-Médard-en-Jalles sont champions de France. [s:ici-gironde]"}
 - {date: "2026-06-07", quand: "6 et 7 juin 2026", texte: "Orléans accueille les finales du championnat de France au stade Jancou. [s:orleans-ville]"}
-- {date: "2026-11-18", quand: "Novembre 2026", texte: "Championnat d'Europe de sixes à Salou (Espagne) : la France est 17e chez les hommes et 12e chez les femmes. [s:wp-euro2026] [c]"}
+- {date: "2026-11-18", quand: "Novembre 2026", texte: "Championnat d'Europe de sixes à Salou (Espagne) : la France est 17e chez les hommes et 12e chez les femmes. [s:wl-salou-h] [s:wl-salou-f]"}
 - {date: "2006-11-21", quand: "21 novembre 2006", texte: "Un site parisien publie une présentation du lacrosse. C'est la plus ancienne trace trouvée à Paris. [s:paris-2007]"}
 - {date: "2007-02-17", quand: "Février 2007", texte: "Paris bat Lille 2-1 lors d'un petit tournoi à Lille, premier match entre équipes françaises selon les Parisiens. [s:paris-2007] [club]"}
 - {date: "2008-01-01", quand: "Janvier 2008", texte: "Création de l'Association française de lacrosse. [s:afl14-presentation]"}
@@ -32,3 +32,8 @@
 - {date: "2019-05-18", quand: "18 et 19 mai 2019", texte: "Un rassemblement national à Orléans essaie les règles destinées aux Jeux olympiques. [s:afl19-orleans]"}
 - {date: "2020-01-01", quand: "2020", texte: "Fondation de la ligue de box franco-belge. [s:clermont-fbbl]"}
 - {date: "2024-07-06", quand: "Juillet 2024", texte: "Premier match entièrement féminin en France. [s:ablock]"}
+- {date: "2009-07-11", quand: "Du 11 au 13 juillet 2009", texte: "Le club parisien accueille un stage financé par la fédération internationale. [s:wl-paris09]"}
+- {date: "2022-04-16", quand: "Avril 2022", texte: "À Wroclaw, la France manque à un but près sa qualification pour le Mondial. [s:wl-route23] Le forfait de la Finlande la repêche en décembre. [s:wl-remplace]"}
+- {date: "2025-03-09", quand: "9 mars 2025", texte: "Première victoire de l'équipe de France féminine : 18-2 contre la Croatie. [s:pb-faro-f]"}
+- {date: "2025-11-29", quand: "29 et 30 novembre 2025", texte: "Première édition du She-Boxmania, tournoi féminin de box, à Lille. [s:lille-she]"}
+- {date: "2026-06-29", quand: "29 juin 2026", texte: "Première victoire de l'équipe de France de box : 11-10 contre le Portugal, au championnat d'Europe de Prague. [s:eblc-26]"}

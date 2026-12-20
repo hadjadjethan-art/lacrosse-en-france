@@ -42,7 +42,7 @@ Ces clubs ne sont pas celui d'aujourd'hui, [Paris Lacrosse](club-paris), déclar
 
 Un site parisien présente le jeu dès novembre 2006. [s:paris-2007] L'entraîneur national de 2010 en attribue le lancement à un étudiant allemand. [s:laxallstars] En février 2007, l'équipe s'entraîne au bois de Vincennes et joue son premier tournoi à Lille. [s:paris-2007] L'association est déclarée le 24 novembre 2008. [jo:200800521361]
 
-Les joueurs s'appellent les Psychos vers 2010 et s'entraînent à Suresnes. [s:lille11-paris] En 2014, la liste fédérale donne Mercenaires pour les hommes et Révolution pour les femmes. [s:afl14-clubs]
+Les joueurs s'appellent les Psychos vers 2010 et s'entraînent à Suresnes. [s:lille11-paris] Du 11 au 13 juillet 2009, le club accueille un stage financé par la fédération internationale. [s:wl-paris09] En 2014, la liste fédérale donne Mercenaires pour les hommes et Révolution pour les femmes. [s:afl14-clubs]
 
 | Année | Compétition | Résultat |
 | --- | --- | --- |

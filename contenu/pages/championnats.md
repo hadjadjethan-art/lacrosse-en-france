@@ -13,7 +13,7 @@ Deux époques se suivent sans se confondre. Le championnat de France actuel se j
 
 ## Saison 2024-25
 
-En août 2024, l'association indique qu'il n'existe pas de championnat de France. [s:afl24-clubs] Elle en met un en place pour cette saison. [s:depeche]
+En août 2024, l'association indique qu'il n'existe pas de championnat de France. [s:afl24-clubs] Elle en met un en place pour cette saison. [s:depeche] Huit équipes y participent. [s:lille-sixes] [club]
 
 | Rang | Équipe | Repères |
 | --- | --- | --- |
@@ -21,10 +21,11 @@ En août 2024, l'association indique qu'il n'existe pas de championnat de France
 | 2 | Toulouse | [s:toulouse-insta] [club] |
 | 3 | Lille | [s:lille] [club] |
 | 5 | Paris | [s:paris] [club] |
+| 6 | Une entente avec Lyon | [s:lyon-fb] [club] |
 
 ## Saison 2025-26
 
-Dix équipes s'engagent, réparties en conférences Nord et Sud puis en deux divisions. [s:wp-france] [c] Le format est décrit dans [les règles propres à l'AFL](regles-afl). [s:afl-championnat]
+Dix équipes s'engagent, réparties en conférences Nord et Sud puis en deux divisions. Toulouse accueille la journée des 17 et 18 janvier 2026. Bordeaux 2 et l'entente Naaki-Pau se retirent en cours de saison. [s:wp-france] [c] Le format est décrit dans [les règles propres à l'AFL](regles-afl). [s:afl-championnat]
 
 Les finales se jouent à Orléans, au stade Jancou, les 6 et 7 juin 2026. [s:orleans-ville] Orléans est éliminé par Lille avant le dernier carré. [s:ici-orleans-bilan]
 
@@ -34,7 +35,7 @@ Angers accueille un premier week-end les 10 et 11 octobre 2026. [s:f3-angers]
 
 ## Et les femmes ?
 
-Le premier match entièrement féminin en France se joue en juillet 2024. [s:ablock]
+Le premier match entièrement féminin en France se joue en juillet 2024. [s:ablock] Depuis 2025, Lille organise un tournoi féminin de box, [le She-Boxmania](boxmania). [s:lille-she]
 
 ## Les championnats de field des années 2010
 

@@ -34,7 +34,6 @@ paris: {titre: "Paris Lacrosse, accueil", editeur: Paris Lacrosse, url: "https:/
 laxallstars: {titre: "Fireside Chat With Coach Billy Tauzin, Team France (12 juillet 2010)", editeur: Lacrosse All Stars, url: "https://laxallstars.com/fireside-chat-with-coach-billy-tauzin-team-france/", lu: 2026-12-19}
 wp-france: {titre: "Crosse en France", editeur: Wikipédia, url: "https://fr.wikipedia.org/wiki/Crosse_en_France", lu: 2026-12-19}
 wp-lille: {titre: "Lille Lacrosse", editeur: Wikipédia, url: "https://fr.wikipedia.org/wiki/Lille_Lacrosse", lu: 2026-12-19}
-wp-euro2026: {titre: "2026 European Sixes Lacrosse Championships", editeur: Wikipédia (en), url: "https://en.wikipedia.org/wiki/2026_European_Sixes_Lacrosse_Championships", lu: 2026-12-19}
 afl-heritage: {titre: "Équipes d'Heritage", editeur: France Lacrosse, url: "https://francelacrosse.org/equipes-heritage", lu: 2026-12-19}
 wp-championnat: {titre: "Championnat de France de crosse", editeur: Wikipédia, url: "https://fr.wikipedia.org/wiki/Championnat_de_France_de_crosse", lu: 2026-12-19}
 # Anciens sites, lus sur archive.org
@@ -66,8 +65,6 @@ wl-euro25: {titre: "2025 European Men's Lacrosse Championship wraps after 10 day
 wl-euro25-angl: {titre: "England qualifies for 2027 World Lacrosse Men's Championship with win over France", editeur: World Lacrosse, url: "https://worldlacrosse.sport/england-qualifies-for-2027-world-lacrosse-mens-championship/", lu: 2026-12-20}
 wl-euro25-grece: {titre: "Four teams move to 3-0 and France wins in the final seconds on day four", editeur: World Lacrosse, url: "https://worldlacrosse.sport/four-teams-move-to-3-0-and-france-wins-in-the-final-seconds-on-day-four-at-2025-european-mens-lacrosse-championship/", lu: 2026-12-20}
 canal32: {titre: "L'équipe de France de lacrosse en stage au Centre sportif de l'Aube", editeur: Canal 32, url: "https://www.canal32.fr/lequipe-de-france-de-lacrosse-en-stage-au-centre-sportif-de-laube-jusqua-dimanche", lu: 2026-12-20}
-wp-edf: {titre: "Équipe de France de crosse", editeur: Wikipédia, url: "https://fr.wikipedia.org/wiki/%C3%89quipe_de_France_de_crosse", lu: 2026-12-20}
-wp-monde2014: {titre: "2014 World Lacrosse Championship", editeur: Wikipédia (en), url: "https://en.wikipedia.org/wiki/2014_World_Lacrosse_Championship", lu: 2026-12-19}
 wp-euro2016: {titre: "2016 European Lacrosse Championship", editeur: Wikipédia (en), url: "https://en.wikipedia.org/wiki/2016_European_Lacrosse_Championship", lu: 2026-12-20}
 wp-monde2018: {titre: "2018 World Lacrosse Championship", editeur: Wikipédia (en), url: "https://en.wikipedia.org/wiki/2018_World_Lacrosse_Championship", lu: 2026-12-20}
 wp-monde2023: {titre: "2023 World Lacrosse Championship", editeur: Wikipédia (en), url: "https://en.wikipedia.org/wiki/2023_World_Lacrosse_Championship", lu: 2026-12-20}
@@ -99,3 +96,45 @@ wl-monde23: {titre: "2023 World Lacrosse Men's Championship, quatrième jour", e
 depeche: {titre: "Le club Naaki Comminges en route vers les championnats de France (2 octobre 2024)", editeur: La Dépêche, url: "https://www.ladepeche.fr/2024/10/02/le-club-naaki-comminges-en-route-vers-les-championnats-de-france-12234476.php", lu: 2026-12-19}
 afl24-clubs: {titre: "Clubs de lacrosse en France (page d'août 2024)", editeur: "France Lacrosse, archivé par archive.org", url: "https://web.archive.org/web/20240808142124/https://francelacrosse.org/clubs-fr", lu: 2026-12-20}
 clermont-arret: {titre: "Messages du Clermont Lacrosse sur Facebook", editeur: "copie sur localgymsandfitness.com", url: "https://www.localgymsandfitness.com/FR/Unknown/444117062440267/Clermont-Lacrosse", lu: 2026-12-20, note: "Page lue par extrait dans un moteur de recherche."}
+# Quatrième vague : résultats officiels
+wl-denver2: {titre: "Denver 2014, deuxième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/denver-day-2/", lu: 2026-12-20}
+wl-denver3: {titre: "Denver 2014, troisième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/denver-day-3/", lu: 2026-12-20}
+wl-denver4: {titre: "Denver 2014, quatrième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/denver-day-4/", lu: 2026-12-20}
+wl-denver5: {titre: "Denver 2014, cinquième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/denver-day-5/", lu: 2026-12-20}
+wl-denver6: {titre: "Denver 2014, sixième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/denver-day-6/", lu: 2026-12-20}
+wl-denver8: {titre: "Denver 2014, huitième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/denver-day-8/", lu: 2026-12-20}
+wl-denver9: {titre: "Denver 2014, neuvième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/denver-day-9/", lu: 2026-12-20}
+wl-2018: {titre: "2018 World Championship, matchs de classement (20 juillet 2018)", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/2018-fil-mens-world-championship-placement-games-recaps/", lu: 2026-12-20}
+wl-2018-19: {titre: "2018 World Championship, résumés du 19 juillet", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/game-recaps-from-2018-mens-world-championship-for-july-19/", lu: 2026-12-20}
+wl-remplace: {titre: "France to replace Finland at 2023 World Lacrosse Men's Championship", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/france-to-replace-finland-at-2023-world-lacrosse-mens-championship/", lu: 2026-12-20}
+wl-route23: {titre: "The Road to San Diego (qualifications européennes de 2022)", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/the-road-to-san-diego-11-mens-teams-earn-world-championship-qualification/", lu: 2026-12-20}
+pb-2022: {titre: "European Qualifiers 2022, résultats", editeur: "Pointbench, statistiques officielles", url: "https://stats.pointbench.com/eqm/2022", lu: 2026-12-20}
+wl-23j2: {titre: "Mondial 2023, deuxième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/wlmc23-day-two-recap/", lu: 2026-12-20}
+wl-23j3: {titre: "Mondial 2023, troisième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/wlmc23-day-three-recap/", lu: 2026-12-20}
+wl-23galles: {titre: "Wales sinks France in quadruple-overtime", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/wales-sinks-france-in-quadruple-overtime-to-claim-second-spot-in-pool-b/", lu: 2026-12-20}
+wl-23j9: {titre: "Mondial 2023, neuvième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/day-nine-recap/", lu: 2026-12-20}
+wl-23j10: {titre: "Mondial 2023, dixième jour et classement final", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/germany-and-czech-republic-win-in-overtime-on-day-ten/", lu: 2026-12-20}
+wl-25j1: {titre: "Euro 2025, premiers matchs", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/nine-teams-claim-wins-on-first-full-slate-of-action-at-the-2025-european-mens-lacrosse-championship/", lu: 2026-12-20}
+wl-25j2: {titre: "Euro 2025, deuxième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/four-favorites-make-successful-debuts-at-2025-european-mens-lacrosse-championship-on-day-two/", lu: 2026-12-20}
+wl-25j3: {titre: "Euro 2025, troisième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/eight-teams-stay-undefeated-after-three-days-at-2025-european-mens-lacrosse-championship/", lu: 2026-12-20}
+wl-25j6: {titre: "Euro 2025, sixième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/play-in-round-wraps-on-day-six-at-2025-european-mens-championship/", lu: 2026-12-20}
+wl-25lettonie: {titre: "Latvia qualifies for 2027 with win over France", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/latvia-qualifies-for-2027-world-lacrosse-mens-championship-with-win-over-france/", lu: 2026-12-20}
+wl-25allemagne: {titre: "Germany qualifies for 2027 with win over France", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/germany-qualifies-for-2027-world-lacrosse-mens-championship-with-win-over-france/", lu: 2026-12-20}
+pb-faro-f: {titre: "EuroLax Sixes 2025, femmes : résultats", editeur: "Pointbench, statistiques officielles", url: "https://stats.pointbench.com/elsw/2025", lu: 2026-12-20}
+pb-faro-h: {titre: "EuroLax Sixes 2025, hommes : résultats", editeur: "Pointbench, statistiques officielles", url: "https://stats.pointbench.com/elsm/2025", lu: 2026-12-20}
+pb-ebox: {titre: "E-Box 2025 : résultats", editeur: "Pointbench, statistiques officielles", url: "https://stats.pointbench.com/ebox/2025", lu: 2026-12-20}
+eblc-26: {titre: "Championnats d'Europe de box 2026, calendrier et résultats masculins", editeur: "EBLC 2026", url: "https://eblc2026.com/schedule-men", lu: 2026-12-20}
+wl-box26: {titre: "Championnats d'Europe de box 2026, classement final", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/ireland-men-and-israel-women-claim-gold-at-2026-european-box-lacrosse-championships/", lu: 2026-12-20}
+wl-salou-f: {titre: "2026 European Sixes Lacrosse Championships, résultats féminins", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/eslc26-women/", lu: 2026-12-20}
+wl-salou-h: {titre: "2026 European Sixes Lacrosse Championships, résultats masculins", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/eslc26-men/", lu: 2026-12-20}
+wl-salou9: {titre: "Salou 2026, neuvième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/eslc26-day-nine/", lu: 2026-12-20}
+wl-salou15: {titre: "Salou 2026, quinzième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/eslc26-day-15/", lu: 2026-12-20}
+wl-salou7: {titre: "Salou 2026, septième jour", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/eslc26-day-seven/", lu: 2026-12-20}
+wl-paris09: {titre: "Paris Lacrosse Club hosts very successful clinic (14 juillet 2009)", editeur: "World Lacrosse", url: "https://worldlacrosse.sport/paris-lacrosse-club-hosts-very-successful-clinic/", lu: 2026-12-20}
+lille-she: {titre: "Le She-Boxmania", editeur: "Lille Métropole Lacrosse", url: "https://www.lille-metropole-lacrosse.com/page/3832429-le-she-boxmania", lu: 2026-12-20}
+lille-belge: {titre: "La ligue belge", editeur: "Lille Métropole Lacrosse", url: "https://www.lille-metropole-lacrosse.com/page/973950-la-ligue-belge", lu: 2026-12-20}
+lille-sixes: {titre: "Championnat France Sixes", editeur: "Lille Métropole Lacrosse", url: "https://www.lille-metropole-lacrosse.com/page/973952-championnat-france-sixes-2025", lu: 2026-12-20}
+el-box25: {titre: "Boxmania issues save the date (28 mai 2026)", editeur: "England Lacrosse", url: "https://www.englandlacrosse.co.uk/news/boxmania-issues-save-the-date-ahead-of-2026-competition", lu: 2026-12-20}
+el-ducks: {titre: "London Ducks claim 2026 Boxmania title", editeur: "England Lacrosse", url: "https://www.englandlacrosse.co.uk/news/london-ducks-claim-2026-boxmania-title", lu: 2026-12-20}
+ptbo: {titre: "Five Members of Provincial Champion Lakers Take Part in International Tournament in France (1er décembre 2026)", editeur: "PtboCanada", url: "https://www.ptbocanada.com/journal/five-members-of-provincial-champion-lakers-take-part-in-international-lacrosse-tournament-in-france", lu: 2026-12-20}
+lyon-fb: {titre: "Messages de Lyon Lacrosse sur Facebook", editeur: "copie sur localgymsandfitness.com", url: "https://www.localgymsandfitness.com/XX/Unknown/212122482183835/LYON-LACROSSE", lu: 2026-12-20}

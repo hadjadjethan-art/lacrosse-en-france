@@ -15,6 +15,7 @@ Le club de Lille lance ce tournoi en novembre 2009 [s:wp-france] [c] et le dispu
 | 2013 | LC Pardubice | Islanders (Irlande) | EuroLaxCo 4e, Valenciennes 8e, Lille 9e [s:box-2013] |
 | 2014 | LC Pardubice | Dreadlax (Royaume-Uni) | Eurolaxco 6e, Lille 10e [s:box-2014] |
 | 2019 | | Lille Métropole Lacrosse | Lille 2e [s:lille] [club] |
+| 2025 | Belgium Axemen (Belgique) | | [s:el-box25] |
 
 ## À retenir
 
@@ -26,7 +27,16 @@ En finale 2012, Pardubice s'impose 13-2. [s:box-2012]
 
 En 2012, Valenciennes y gagne le premier match de son histoire, contre Paris. [s:hainaut-2012] [club]
 
-Un tournoi féminin, le She-Boxmania, existe aujourd'hui à côté du premier. [s:lille]
+## Le She-Boxmania
+
+Lille crée en 2025 un tournoi réservé aux femmes. Six équipes disputent la première édition, les 29 et 30 novembre. [s:lille-she]
+
+| Édition | Vainqueur | Repères |
+| --- | --- | --- |
+| 2025 | Edin-Bru (Écosse) | Équipe de joueuses écossaises, anglaises et canadiennes [s:lille-she] |
+| 2026 | London Ducks (Angleterre) | Invaincues, 5-4 en finale contre LCC Selmy [s:ptbo] [s:el-ducks] |
+
+En 2026, les Gauloises s'inclinent 1-12 face aux futures gagnantes. [s:el-ducks]
 
 ## Les équipes de box
 
