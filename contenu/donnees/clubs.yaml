@@ -21,7 +21,7 @@
   officiel: "SMJ Lacrosse - Bordeaux Métropole [jo:202000340393]"
   creation: "Déclaré le 14 août 2020 [jo:202000340393]"
   embleme: "Les Mariners [s:ici-gironde]"
-  pratique: "Deux équipes masculines, un groupe de jeunes, une section féminine lancée en 2025 [s:ici-gironde]"
+  pratique: "Deux équipes masculines, un groupe de jeunes [s:ici-gironde]"
   lieu: "Saint-Médard-en-Jalles, bords de Jalles : lundi soir pour les adultes [s:ici-gironde], jeudi pour les 8-15 ans [s:smj-helloasso]"
   palmares:
     - [2024-25, Championnat de France sixes, "Champion", "[s:ici-gironde]"]
@@ -31,7 +31,7 @@
 
     Le club compte une quarantaine de joueurs en 2024-25, sous la présidence de Gaëtan Hermant. [s:ici-gironde]
 
-    Champions de France 2024-25, les Mariners lancent à la rentrée 2025 une section féminine, alliée à Toulouse pour jouer. [s:ici-gironde]
+    Les Mariners sont les premiers champions de France de sixes, en 2024-25. [s:ici-gironde]
 
     Une autre association, les Squales du Lacrosse Médoc, existait déjà en Gironde : elle a été déclarée à Gaillan-en-Médoc en 2012 [jo:201200370566] et figurait sur la liste fédérale de 2014. [s:afl14-clubs]
   liens: {HelloAsso: "https://www.helloasso.com/associations/smj-lacrosse"}
@@ -42,7 +42,7 @@
   officiel: "Bourges Lacrosse [jo:202600220249]"
   creation: "Déclaré le 17 mai 2026 ; une première association du même nom date du 11 octobre 2016 [jo:202600220249] [jo:201600440297]"
   palmares:
-    - ["2018", "Championnat de France, à Orléans", "Une victoire, une défaite", "[s:orleans-2018]"]
+    - ["2018", "Championnat de France (field), à Orléans", "Une victoire, une défaite", "[s:orleans-2018]"]
   histoire: |
     Une première association Bourges Lacrosse est déclarée en octobre 2016 à Saint-Doulchard. [jo:201600440297] Elle figure sur les listes fédérales de 2017 [s:afl17-clubs] et de 2019. [s:afl19-clubs] En juin 2018, au championnat de France, elle bat Orléans 4-3 et s'incline 8-5 contre Lille. [s:orleans-2018]
 
@@ -87,9 +87,9 @@
     - ["2011", "Bbox, tournoi de box en Belgique", "Vainqueur", "[s:lille13-palmares] [s:lille11-saison]"]
     - ["2011", Boxmania, "3e", "[s:lille13-palmares] [club]"]
     - ["2012", Ligue belge, "3e selon le site de 2013, 2e selon l'actuel", "[s:lille13-palmares] [s:lille] [x]"]
-    - ["2013", Championnat de France, "Champion, en entente avec Valenciennes", "[s:lille13-champions]"]
+    - ["2013", Championnat de France (field), "Champion, en entente avec Valenciennes", "[s:lille13-champions]"]
     - ["2017, 2018", Ligue belge, "2e", "[s:lille] [club]"]
-    - ["2018", "Championnat de France, à Orléans", "Champion, à la différence de buts", "[s:orleans-2018]"]
+    - ["2018", "Championnat de France (field), à Orléans", "Champion, à la différence de buts", "[s:orleans-2018]"]
     - ["2019", Boxmania, "2e", "[s:lille] [club]"]
     - ["2019", Coupe de Belgique, "3e", "[s:lille] [club]"]
     - ["2020", Ligue de box franco-belge, "2e", "[s:lille] [club]"]
@@ -99,7 +99,7 @@
   histoire: |
     Des amis découvrent le jeu en 2006 au salon Vital'Sport de Décathlon. La fédération européenne leur envoie dix crosses, dix casques et dix paires de gants. [s:lille13-histoire] Le groupe joue d'abord dans une section du club Lille Métropole Roller [s:lille], sous le nom de Spartiates et à la Halle de Glisse. [s:lille13-histoire]
 
-    À partir de 2010, l'équipe s'inscrit aux compétitions belges, faute d'adversaires en France. [s:lille13-histoire] Elle gagne avec Valenciennes le premier championnat de France, en 2013. [s:lille13-champions]
+    À partir de 2010, l'équipe s'inscrit aux compétitions belges, faute d'adversaires en France. [s:lille13-histoire] Elle gagne avec Valenciennes le premier championnat de France de field, en 2013. [s:lille13-champions]
 
     En 2018, la section devient une association à part entière. [s:lille] [jo:201800320868]
 
@@ -142,7 +142,7 @@
   pratique: "Field, box et sixes [s:orleans-site]"
   lieu: "Stade Fernand-Sauget, Saint-Cyr-en-Val [s:orleans-site]"
   palmares:
-    - ["2018", "Championnat de France, à Orléans", "Une victoire, une défaite", "[s:orleans-2018]"]
+    - ["2018", "Championnat de France (field), à Orléans", "Une victoire, une défaite", "[s:orleans-2018]"]
     - [2024-25, Championnat de France sixes, "4e", "[t:Ethan Hadjadj, décembre 2026]"]
     - ["2025-26", Championnat de France sixes, "Éliminé par Lille avant le dernier carré", "[s:ici-orleans-bilan]"]
   histoire: |
@@ -164,8 +164,8 @@
   palmares:
     - ["2009", Boxmania, "Vainqueur, Paris Psychos", "[s:box-hist]"]
     - ["2010", Boxmania, "4e", "[s:box-2010]"]
-    - ["2013", Championnat de France, "3e", "[s:lille13-champions]"]
-    - ["2014", Championnat de France, "1er après deux journées sur trois", "[s:afl14-edition]"]
+    - ["2013", Championnat de France (field), "3e", "[s:lille13-champions]"]
+    - ["2014", Championnat de France (field), "1er après deux journées sur trois", "[s:afl14-edition]"]
     - [2024-25, Championnat de France sixes, "5e", "[s:paris] [club]"]
     - [2025-26, Championnat de France sixes, "Champion, équipe 1", "[s:paris] [club]"]
     - [2025-26, Championnat de France sixes, "6e, équipe 2", "[s:paris] [club]"]
@@ -200,16 +200,11 @@
   officiel: "Toulouse Lacrosse [jo:202300180568]"
   creation: "Déclaré le 18 avril 2023 [jo:202300180568]"
   embleme: "Oie grise, les Grey Geese [s:wp-france] [s:orleans-site]"
-  pratique: "Masculin ; féminin en alliance avec Bordeaux depuis 2025 [s:ici-gironde]"
   lieu: "Le jeudi soir [s:toulouse-insta]"
   palmares:
     - [2024-25, Championnat de France sixes, "2e", "[s:toulouse-insta] [t:Ethan Hadjadj, décembre 2026]"]
   histoire: |
     L'association est déclarée le 18 avril 2023 pour faire connaître le lacrosse au grand public. [jo:202300180568] Le club dit vouloir développer la pratique à Toulouse et dans sa région. [s:toulouse-helloasso]
-
-    En 2025, ses joueuses s'allient à celles de Bordeaux. [s:ici-gironde]
-
-    Les finales 2026-27 du championnat sont annoncées à Toulouse les 19 et 20 juin 2027. [s:afl-evenements]
   liens: {Liens: "https://linktr.ee/toulouselacrosse"}
 
 - id: troyes

@@ -23,6 +23,8 @@ Ethan Hadjadj est vice-président de Paris Lacrosse. Pour que cela ne pèse pas 
 | [c] | L'information n'a été trouvée que dans une source fragile, comme Wikipédia |
 | [t:nom, date] | Une personne l'a raconté et a accepté d'être citée |
 
+Seuls les faits accomplis sont repris : un projet, un calendrier ou une intention n'entre pas dans l'encyclopédie.
+
 Quand rien n'a été trouvé sur un sujet, la rubrique n'apparaît pas. Les fiches n'ont pas encore été relues par les clubs.
 
 Wikipédia sert de piste. Un fait qui ne repose que sur elle porte la mention « À confirmer ».

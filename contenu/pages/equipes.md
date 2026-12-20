@@ -28,7 +28,7 @@ La première sélection joue en août 2008, l'année où naît l'Association fra
 | 2026 | Hommes, sixes | Championnat d'Europe, Salou (Espagne) | 17e [s:wp-euro2026] [c] |
 | 2026 | Femmes, sixes | Championnat d'Europe, Salou (Espagne) | 12e [s:wp-euro2026] [c] |
 
-Vingt-quatre joueurs et joueuses avaient préparé ce dernier tournoi lors d'un stage à Troyes. L'objectif affiché était une place dans les cinq premiers. [s:canal32]
+Vingt-quatre joueurs et joueuses avaient préparé ce dernier tournoi lors d'un stage à Troyes. [s:canal32]
 
 ## Scores retrouvés
 
@@ -127,34 +127,16 @@ En 2025, Lucas Menendez marque quatre buts contre la Grèce. Le gardien Joseph V
 | Période | Entraîneur |
 | --- | --- |
 | 2010 | Billy Tauzin [s:laxallstars] |
-| 2016 et 2018 | James Johnson [s:afl17-equipe] [s:lax-2018] |
+| 2016 | James Johnson [s:afl17-equipe] |
 | 2019 | Brendan Bonacum, membre de l'encadrement [s:afl19-staff] |
 | 2025-2026 | Dylan Snyder, entraîneur en chef [s:afl-equipes] |
 
-## Groupes annoncés
-
-### Denver 2014
-
-Liste officielle publiée avant le tournoi : elle peut différer des joueurs présents. [s:afl14-denver]
-
-- **Gardiens :** Sébastien Raynal, Pierre McIlwee. [s:afl14-denver]
-- **Défenseurs :** Cédric Montay, Aurélien Saint-Paul, Nick Rodricks, Jesse Chedotal, Tom Marples, Robin Helsby. [s:afl14-denver]
-- **Milieux :** Grégoire Rouet, Alexis Annoot, Benoît Brassart, Nicolas Breuillé, Maxime Chilinski, Félix De Clercq, Dom Sandy, Andrew Grier, Vincent Bouchet, Nicolas Carton. [s:afl14-denver]
-- **Attaquants :** François Labbé, Axel Andrup, Jared Baumeister, Brady Martin, Pierre Atkinson. [s:afl14-denver]
-
-### Budapest 2016
+## Le groupe de Budapest 2016
 
 - **Gardien :** Joseph Varela. [s:afl17-equipe]
 - **Défenseurs :** Maxime Chilinski, Nicolas Carton, François Carton, Jesse Chedotal. [s:afl17-equipe]
 - **Milieux :** Dylan Snyder, Benoît Brassart, Christophe Brenon, Dominic Sandy, Étienne Desoil, Gaëtan Hermant, Gauthier Sauvebois, Richard Lu, Thomas Flamen. [s:afl17-equipe]
 - **Attaquants :** Liman Metolli, François Labbé, Baptiste Desoil, Paul Lefebvre, Nicolas Constant, Jared Baumeister. [s:afl17-equipe]
-
-### Netanya 2018
-
-- **Gardien :** Joe Varela. [s:lax-2018]
-- **Défenseurs :** Nicolas Carton, Jesse Chedotal, Maxime Chilinski, Lester Salmins, AJ Smith, John Snyder. [s:lax-2018]
-- **Milieux :** Keivan Bengel, Benoît Brassart, Félix De Clercq, Étienne Desoil, Thomas Flamen, Rémy Giacotto, Paul Lefebvre, Paul Maître, Quentin Norris, Dom Sandy, Dylan Snyder. [s:lax-2018]
-- **Attaquants :** Jared Baumeister, Kevin Bertrand, Baptiste Desoil, Alex Morghese. [s:lax-2018]
 
 ## Qui pouvait jouer en 2014 ?
 

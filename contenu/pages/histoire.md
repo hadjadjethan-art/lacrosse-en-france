@@ -26,9 +26,9 @@ Nevers se lance en 2009. [jo:200900311073] Au printemps 2011, des joueurs de Par
 
 L'année 2012 voit naître des équipes à Briançon, dans le Médoc et à Roanne. [s:afl14-clubs]
 
-## 2013-2015 : les premiers championnats
+## 2013-2015 : les championnats de field
 
-Le premier championnat de France s'ouvre sous la neige, près de Disneyland, les 23 et 24 février 2013. [s:lille13-j1] Trois équipes y participent, [puis quatre en 2014](championnats). [s:afl14-j1]
+Le premier championnat de France, en field, s'ouvre sous la neige, près de Disneyland, les 23 et 24 février 2013. [s:lille13-j1] Trois équipes y participent, [puis quatre en 2014](championnats). [s:afl14-j1]
 
 La fédération compte huit clubs en 2014. [s:afl14-clubs] Orléans naît la même année, imaginé par deux amis qui s'échangeaient la balle à la pause de midi. [s:afl14-orleans]
 
@@ -36,13 +36,13 @@ Une troisième édition se dispute en 2015. [s:lille15-infos]
 
 ## 2016-2019 : des rassemblements plutôt qu'un championnat
 
-La carte change. En 2017, la fédération affiche six clubs : Lille, Orléans, Bourges, Marseille, Lyon et Paris. [s:afl17-clubs] Les joueurs se retrouvent lors de week-ends nationaux, en octobre et en décembre 2016. [s:afl17-accueil]
+La carte change. En 2017, la fédération affiche six clubs : Lille, Orléans, Bourges, Marseille, Lyon et Paris. [s:afl17-clubs]
 
 Orléans ranime le championnat en juin 2018, avec Lille et Bourges. Lille gagne à la différence de buts. [s:orleans-2018]
 
-En novembre 2018, un arbitre belge vient former des Français à Villepinte, où un club de football américain prépare une section. [s:afl18-arbitres] [s:afl18-villepinte]
+En novembre 2018, un arbitre belge vient former des Français à Villepinte. [s:afl18-arbitres]
 
-Fin 2019, Besançon et Reims ont rejoint la liste des clubs, et Marseille l'a quittée. Strasbourg, Villepinte, Bordeaux et le Roussillon ont un projet. [s:afl19-clubs] À Orléans, en mai, les joueurs essaient déjà les règles pensées pour les Jeux olympiques. [s:afl19-orleans]
+Fin 2019, Besançon et Reims ont rejoint la liste des clubs, et Marseille l'a quittée. [s:afl19-clubs] À Orléans, en mai, les joueurs essaient déjà les règles pensées pour les Jeux olympiques. [s:afl19-orleans]
 
 ## 2020-2022 : le Sud et le box
 
@@ -52,4 +52,4 @@ Une ligue de box franco-belge démarre en 2020. [s:clermont-fbbl] Des clubs se d
 
 En octobre 2023, le sixes entre au programme des Jeux de Los Angeles 2028. [s:afl-apropos] L'association change de président en mars 2024, Paul Maître succédant à François Labbé. [s:wp-france] [c]
 
-En juillet 2024 se joue le premier match entièrement féminin. [s:ablock] Le championnat de France reprend en octobre. [s:depeche] La première équipe de France féminine joue en mars 2025. [s:afl-equipes] De nouveaux clubs apparaissent à Pau, Nantes, Bourges et Troyes en 2025 et 2026. [s:afl-clubs]
+En juillet 2024 se joue le premier match entièrement féminin. [s:ablock] La saison 2024-25 voit naître le championnat de France de sixes. [t:Ethan Hadjadj, décembre 2026] La première équipe de France féminine joue en mars 2025. [s:afl-equipes] De nouveaux clubs apparaissent à Pau, Nantes, Bourges et Troyes en 2025 et 2026. [s:afl-clubs]

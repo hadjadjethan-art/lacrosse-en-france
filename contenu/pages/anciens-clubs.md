@@ -2,7 +2,7 @@
 titre: Anciens clubs et autres groupes
 resume: Les équipes d'hier et d'aujourd'hui qui ne figurent pas sur la liste de France Lacrosse.
 ---
-Vingt équipes ont joué, ou se sont déclarées, hors de la liste actuelle de France Lacrosse. [s:afl-clubs] Les témoignages d'anciens joueurs sont les bienvenus.
+Dix-neuf équipes ont joué, ou se sont déclarées, hors de la liste actuelle de France Lacrosse. [s:afl-clubs] Les témoignages d'anciens joueurs sont les bienvenus.
 
 ## Vue d'ensemble
 
@@ -27,7 +27,6 @@ Vingt équipes ont joué, ou se sont déclarées, hors de la liste actuelle de F
 | Taninges | Comets Club de Lacrosse | Déclaré en avril 2025 [jo:202500191412] |
 | Valbonne | Riviera Lacrosse | Déclaré en octobre 2024 [jo:202400440054] |
 | Valenciennes et Condé-sur-l'Escaut | Haveurs Hainaut Lacrosse | Déclarés en mai 2011 [jo:201100221147] |
-| Villepinte | Section des Diables Rouges | Annoncée pour le printemps 2019 [s:afl18-villepinte] |
 
 ## Valenciennes, les Haveurs
 
@@ -35,7 +34,7 @@ L'association est déclarée en mai 2011. [jo:201100221147] Elle est fondée par
 
 En septembre 2012, l'équipe se montre au salon Vital'Sport. [s:hainaut-2012] Deux mois plus tard, elle découvre la compétition au Boxmania. [s:box-2012] Suit un titre de champion de France partagé avec Lille en 2013. [s:lille13-champions]
 
-En 2014, le club remporte seul le championnat, finit deuxième de la Coupe de Belgique et représente la France à la Ken Galluccio Cup, à Gand, un tournoi européen de clubs. [s:hainaut-2014] [s:uphf] Wikipédia lui attribue aussi le titre 2015. [s:wp-championnat] [c]
+En 2014, le club remporte seul le championnat et finit deuxième de la Coupe de Belgique. [s:hainaut-2014] [s:uphf] Wikipédia lui attribue aussi le titre 2015. [s:wp-championnat] [c]
 
 ## Nevers
 
@@ -57,15 +56,15 @@ Fondé en 2017, le club compte six joueurs dans ses débuts et accueille hommes,
 
 ## Clermont-Ferrand
 
-Le projet naît en 2015 avec Thomas Estevez et Simon Brossier, ancien international français. Mis en sommeil par leur départ, il repart en 2020 et réunit une dizaine de joueurs. [s:clermont-2021] L'association est déclarée en mars 2021. [jo:202100101199] Sept Clermontois intègrent la sélection régionale de box en 2021-22. [s:clermont-fbbl]
+Le projet naît en 2015 avec Thomas Estevez et Simon Brossier, ancien international français. Mis en sommeil par leur départ, il repart en 2020 et réunit une dizaine de joueurs. [s:clermont-2021] L'association est déclarée en mars 2021. [jo:202100101199]
 
 ## Caen, les Vikings
 
-Charles James commence seul dans son garage, puis fonde le club avec des amis. [s:caen-2024] À l'automne 2024, sept joueurs et joueuses s'entraînent sur la côte, deux fois par semaine, et font équipe avec Orléans en championnat. [s:presse-caen] La dissolution est déclarée en septembre 2026. [jo:202600400381]
+Charles James commence seul dans son garage, puis fonde le club avec des amis. [s:caen-2024] À l'automne 2024, sept joueurs et joueuses s'entraînent sur la côte, deux fois par semaine. [s:presse-caen] La dissolution est déclarée en septembre 2026. [jo:202600400381]
 
 ## Comminges, le Naaki
 
-Déclaré en novembre 2021 à Miramont-de-Comminges [jo:202100460344], le Naaki prend part au championnat 2024-25 [s:depeche] et en termine septième. [t:Ethan Hadjadj, décembre 2026] L'équipe s'entraîne au stade de football de Miramont et lance une cagnotte pour payer ses déplacements. [s:naaki-2024] Sa dissolution est déclarée le 24 novembre 2026. [jo:202600480906]
+Déclaré en novembre 2021 à Miramont-de-Comminges [jo:202100460344], le Naaki termine septième du championnat 2024-25. [t:Ethan Hadjadj, décembre 2026] L'équipe s'entraîne au stade de football de Miramont et lance une cagnotte pour payer ses déplacements. [s:naaki-2024] Sa dissolution est déclarée le 24 novembre 2026. [jo:202600480906]
 
 ## Velay
 
@@ -90,4 +89,4 @@ En mai 2017, la fédération affiche six clubs : Lille, Orléans, Bourges, Marse
 
 ## La liste de 2019
 
-En décembre 2019, elle en affiche sept : Lille, Orléans, Bourges, Lyon, Paris, Besançon et Reims. Des projets sont signalés à Strasbourg, Villepinte, Bordeaux et dans le Roussillon. [s:afl19-clubs]
+En décembre 2019, elle en affiche sept : Lille, Orléans, Bourges, Lyon, Paris, Besançon et Reims. [s:afl19-clubs]

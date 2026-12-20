@@ -165,7 +165,7 @@ ac = Page("index", NOM, "L’encyclopédie libre et sourcée du lacrosse frança
 ac.corps = (f'<section class="hero"><div><h1>Lacrosse en France</h1><p>Règles, clubs, palmarès : ce que l’on sait, et d’où on le tient.</p></div>{terrain()}</section>'
   '<section class="portes"><a href="regles.html"><h2>Comprendre le jeu</h2><p>Sixes, field, box, et les règles propres au championnat de France.</p></a>'
   '<a href="clubs.html"><h2>Trouver un club</h2><p>Douze fiches bâties sur le même modèle, d’Angers à Troyes.</p></a>'
-  '<a href="championnats.html"><h2>Suivre le championnat</h2><p>Le palmarès depuis 2013, saison par saison.</p></a>'
+  '<a href="championnats.html"><h2>Suivre le championnat</h2><p>Le sixes depuis 2024-25, et le field des années 2010.</p></a>'
   '<a href="equipes.html"><h2>Suivre les Bleus</h2><p>Dix-huit ans de tournois, adversaire par adversaire.</p></a>'
   '<a href="histoire.html"><h2>Remonter le temps</h2><p>Une démonstration au Parc des Princes en 1913, puis le vrai départ à Lille en 2006.</p></a>'
   '<a href="anciens-clubs.html"><h2>Retrouver un ancien club</h2><p>Haveurs, Squales, Bûcherons : les équipes qui ont compté.</p></a></section>'

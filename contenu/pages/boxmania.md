@@ -16,8 +16,6 @@ Le club de Lille lance ce tournoi en novembre 2009 [s:wp-france] [c] et le dispu
 | 2014 | LC Pardubice | Dreadlax (Royaume-Uni) | Eurolaxco 6e, Lille 10e [s:box-2014] |
 | 2019 | | Lille Métropole Lacrosse | Lille 2e [s:lille] [club] |
 
-L'édition 2016 se joue les 5 et 6 novembre. [s:afl17-accueil]
-
 ## À retenir
 
 En 2010, Lille bat Paris 8-6 en demi-finale, puis Tilburg 5-4 en finale à la mort subite. [s:box-2010]
@@ -41,4 +39,4 @@ En 2019, la fédération recense deux équipes formées de joueurs de plusieurs 
 
 ## La ligue franco-belge
 
-La French Belgian Box League est fondée en 2020 par des clubs français et belges. En 2021-22, les jeunes clubs d'Auvergne-Rhône-Alpes y engagent une sélection commune. [s:clermont-fbbl] Lille en est deuxième en 2020. [s:lille] [club]
+La French Belgian Box League est fondée en 2020 par des clubs français et belges. [s:clermont-fbbl] Lille en est deuxième en 2020. [s:lille] [club]

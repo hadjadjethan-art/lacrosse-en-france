@@ -6,7 +6,7 @@
 - {date: "2018-06-09", quand: "9 et 10 juin 2018", texte: "Lille gagne à Orléans le championnat de France, à la différence de buts devant Orléans et Bourges. [s:orleans-2018]"}
 - {date: "2023-06-21", quand: "2023", texte: "La France se classe 18e du championnat du monde, son meilleur résultat. [s:afl-equipes]"}
 - {date: "2023-10-16", quand: "Octobre 2023", texte: "Le lacrosse est admis au programme des Jeux olympiques de Los Angeles 2028, en version sixes. [s:afl-apropos]"}
-- {date: "2024-10-05", quand: "5 et 6 octobre 2024", texte: "Le championnat de France 2024-25 débute à Orléans. [s:depeche]"}
+- {date: "2024-10-05", quand: "Automne 2024", texte: "Début du championnat de France de sixes. [t:Ethan Hadjadj, décembre 2026]"}
 - {date: "2025-03-05", quand: "5 mars 2025", texte: "Première équipe de France féminine, en sixes, à Faro (Portugal). [s:afl-equipes] Elle s'incline 27-2 contre la Pologne le premier jour. [s:wl-wesq]"}
 - {date: "2025-05-01", quand: "Mai 2025", texte: "Première équipe de France masculine de box, au tournoi E-Box de Prague. [s:afl-equipes] [s:orleans-site]"}
 - {date: "2025-06-30", quand: "Saison 2024-25", texte: "Les Mariners de Saint-Médard-en-Jalles sont champions de France. [s:ici-gironde]"}
@@ -19,7 +19,7 @@
 - {date: "2010-07-16", quand: "Du 16 au 23 juillet 2010", texte: "Première participation au championnat du monde, à Manchester : deux victoires, cinq défaites et une 27e place. [s:afl14-resultats]"}
 - {date: "2010-11-13", quand: "13 et 14 novembre 2010", texte: "Lille remporte le Boxmania. Des Lilloises et des Parisiennes s'y affrontent. [s:box-2010]"}
 - {date: "2011-04-12", quand: "Printemps 2011", texte: "Premier rassemblement national, à Suresnes, avec Paris, Lille, Nevers et Lyon. [s:lille11-paris]"}
-- {date: "2013-02-23", quand: "23 et 24 février 2013", texte: "Premier week-end du premier championnat de France. [s:lille13-j1]"}
+- {date: "2013-02-23", quand: "23 et 24 février 2013", texte: "Premier week-end du premier championnat de France, en field. [s:lille13-j1]"}
 - {date: "2013-05-17", quand: "17 mai 2013", texte: "Lille annonce le titre de l'entente Lille-Valenciennes, champion invaincu. [s:lille13-champions]"}
 - {date: "2013-08-15", quand: "Août 2013", texte: "La sélection joue la Celtic Cup à Limerick : une victoire, une défaite. [s:lille13-irlande]"}
 - {date: "2014-06-06", quand: "6 juin 2014", texte: "Les Haveurs du Hainaut font le bilan de leur saison de champions de France. [s:hainaut-2014] [s:uphf]"}
