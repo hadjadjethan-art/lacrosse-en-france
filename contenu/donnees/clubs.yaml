@@ -7,18 +7,13 @@
   officiel: "Lacrosse Angers [jo:202400381043]"
   creation: "Déclaré le 1er septembre 2024 [jo:202400381043]"
   embleme: "Cerf, les Deers [s:f3-angers]"
-  couleurs: "[c]"
   pratique: "Sixes masculin [s:f3-angers]"
-  lieu: "[c]"
   palmares: []
   histoire: |
     L'association Lacrosse Angers est déclarée le 1er septembre 2024 et son annonce paraît au Journal officiel du 17 septembre. [jo:202400381043]
 
     Les 10 et 11 octobre 2026, le complexe omnisports Jacques-Millot accueille un week-end du championnat de France. France 3 consacre alors un reportage au club et à ses joueurs, surnommés les Deers. [s:f3-angers]
   liens: {}
-  questions:
-    - "Wikipédia date le club de 2025, le Journal officiel de 2024 : quand ont eu lieu les premiers entraînements ?"
-    - "Couleurs, lieu d'entraînement habituel, résultats par saison."
 
 - id: bordeaux
   ville: Bordeaux
@@ -26,43 +21,35 @@
   officiel: "SMJ Lacrosse - Bordeaux Métropole [jo:202000340393]"
   creation: "Déclaré le 14 août 2020 [jo:202000340393]"
   embleme: "Les Mariners [s:ici-gironde]"
-  couleurs: "[c]"
   pratique: "Deux équipes masculines, un groupe de jeunes, une section féminine lancée en 2025 [s:ici-gironde]"
-  lieu: "Saint-Médard-en-Jalles, bords de Jalles [s:ici-gironde]"
+  lieu: "Saint-Médard-en-Jalles, bords de Jalles : lundi soir pour les adultes [s:ici-gironde], jeudi pour les 8-15 ans [s:smj-helloasso]"
   palmares:
     - [2024-25, Championnat de France sixes, "Champion", "[s:ici-gironde]"]
     - [2025-26, Championnat de France sixes, "Finaliste", "[s:wp-france] [c]"]
   histoire: |
     Le club est déclaré le 14 août 2020 à Saint-Médard-en-Jalles, à l'ouest de Bordeaux. [jo:202000340393] Il se présente comme la première association de lacrosse de Gironde. [s:smj-helloasso] [club]
 
+    Le club compte une quarantaine de joueurs en 2024-25, sous la présidence de Gaëtan Hermant. [s:ici-gironde]
+
     Champions de France 2024-25, les Mariners lancent à la rentrée 2025 une section féminine, alliée à Toulouse pour jouer. [s:ici-gironde]
 
     Une autre association, les Squales du Lacrosse Médoc, existait déjà en Gironde : elle a été déclarée à Gaillan-en-Médoc en 2012 [jo:201200370566] et figurait sur la liste fédérale de 2014. [s:afl14-clubs]
   liens: {HelloAsso: "https://www.helloasso.com/associations/smj-lacrosse"}
-  questions:
-    - "Y a-t-il un lien entre les Squales du Médoc (2012) et les Mariners (2020) ?"
-    - "Couleurs, score de la finale 2024-25."
 
 - id: bourges
   ville: Bourges
   nom: Bourges Lacrosse
   officiel: "Bourges Lacrosse [jo:202600220249]"
   creation: "Déclaré le 17 mai 2026 ; une première association du même nom date du 11 octobre 2016 [jo:202600220249] [jo:201600440297]"
-  embleme: "[c]"
-  couleurs: "[c]"
-  pratique: "[c]"
-  lieu: "[c]"
   palmares:
-    - ["2018", "Championnat de France, à Orléans", "Participant", "[s:orleans-2018]"]
+    - ["2018", "Championnat de France, à Orléans", "Une victoire, une défaite", "[s:orleans-2018]"]
   histoire: |
-    Une première association Bourges Lacrosse est déclarée en octobre 2016 à Saint-Doulchard. [jo:201600440297] Elle joue en juin 2018 à Orléans, face à Lille et Orléans. [s:orleans-2018]
+    Une première association Bourges Lacrosse est déclarée en octobre 2016 à Saint-Doulchard. [jo:201600440297] Elle figure sur les listes fédérales de 2017 [s:afl17-clubs] et de 2019. [s:afl19-clubs] En juin 2018, au championnat de France, elle bat Orléans 4-3 et s'incline 8-5 contre Lille. [s:orleans-2018]
+
+    Un de ses joueurs, Yohan Maillot, est alors trésorier de l'association nationale. [s:afl19-bureau]
 
     Le club actuel est une nouvelle association, déclarée le 17 mai 2026 à Moulins-sur-Yèvre. [jo:202600220249] France Lacrosse le range parmi les clubs créés en 2026. [s:afl-clubs]
   liens: {Instagram: "https://www.instagram.com/bourges.lacrosse18/"}
-  questions:
-    - "Le club de 2026 est-il une relance de celui de 2016, avec les mêmes personnes ?"
-    - "Quand l'activité du premier club s'est-elle arrêtée ?"
-    - "Emblème, couleurs, sections, lieu d'entraînement."
 
 - id: grenoble
   ville: Grenoble
@@ -70,7 +57,6 @@
   officiel: "Grenoble Métropole Lacrosse [jo:202100440799]"
   creation: "Déclaré le 22 octobre 2021 [jo:202100440799]"
   embleme: "Les Bouquetins [s:gremag]"
-  couleurs: "[c]"
   pratique: "Entraînement mixte, à partir de 15 ans [s:isere-grenoble]"
   lieu: "Stade Bachelard, Grenoble [s:isere-grenoble]"
   palmares:
@@ -82,9 +68,6 @@
 
     Le club participe au championnat de France et à des tournois à l'étranger, notamment en Italie. [s:gml] [club]
   liens: {Site: "https://iserelacrosse.fr/grenoble-lacrosse.html", Instagram: "https://www.instagram.com/grenoblelacrosse/"}
-  questions:
-    - "Grenoble et l'Union Rhodanienne se disent chacun premier club de l'Isère : Isère Lacrosse a été déclarée en 2020, Grenoble en 2021."
-    - "Couleurs, résultats par saison."
 
 - id: lille
   ville: Lille
@@ -94,7 +77,7 @@
   embleme: "Les Wild Seagulls, des mouettes [s:lille] [s:wp-france]"
   couleurs: "Rouge et bleu [s:wp-lille] [c]"
   pratique: "Box, field et sixes ; sections hommes, femmes et junior mixte dès 10 ans [s:lille]"
-  lieu: "[c]"
+  lieu: "Halle de Glisse, 343 rue de Marquillies (2019) [s:afl19-clubs]"
   palmares:
     - ["2009", Boxmania, "2e", "[s:box-hist]"]
     - ["2010", Boxmania, "Vainqueur", "[s:box-2010]"]
@@ -106,6 +89,7 @@
     - ["2012", Ligue belge, "3e selon le site de 2013, 2e selon l'actuel", "[s:lille13-palmares] [s:lille] [x]"]
     - ["2013", Championnat de France, "Champion, en entente avec Valenciennes", "[s:lille13-champions]"]
     - ["2017, 2018", Ligue belge, "2e", "[s:lille] [club]"]
+    - ["2018", "Championnat de France, à Orléans", "Champion, à la différence de buts", "[s:orleans-2018]"]
     - ["2019", Boxmania, "2e", "[s:lille] [club]"]
     - ["2019", Coupe de Belgique, "3e", "[s:lille] [club]"]
     - ["2020", Ligue de box franco-belge, "2e", "[s:lille] [club]"]
@@ -121,9 +105,6 @@
 
     Le club organise deux tournois de box, [le Boxmania](boxmania) et le She-Boxmania. [s:lille]
   liens: {Site: "https://www.lille-metropole-lacrosse.com", Instagram: "https://www.instagram.com/lille_lacrosse/"}
-  questions:
-    - "D'où vient le titre de champion de France 2010 cité par le club, absent de son palmarès de 2013 ?"
-    - "Date du passage du nom Spartiates à Wild Seagulls."
 
 - id: lyon
   ville: Lyon
@@ -131,18 +112,13 @@
   officiel: "Lyon Lacrosse [jo:201400451050]"
   creation: "Déclaré le 26 octobre 2014 [jo:201400451050] ; la fédération indiquait 2010 [s:afl14-clubs] et Wikipédia donne aussi 2018 [s:wp-france] [x]"
   embleme: "Les Lions [s:orleans-site]"
-  couleurs: "[c]"
   pratique: "Lacrosse féminin, masculin et box [s:lyon-insta] [club]"
-  lieu: "[c]"
   palmares: []
   histoire: |
-    En 2010, l'entraîneur de l'équipe de France cite Lyon parmi les équipes en cours de formation. [s:laxallstars] Des Lyonnais participent au rassemblement national de Suresnes au printemps 2011. [s:lille11-paris] L'association Lyon Lacrosse est déclarée le 26 octobre 2014. [jo:201400451050]
+    Le 22 mars 2008, Ivan Briel ouvre un blog pour créer une équipe à Lyon. [s:lyon-2008] En 2009, un groupe s'entraîne le dimanche matin. [s:lyon-2009] En 2010, l'entraîneur de l'équipe de France cite Lyon parmi les équipes en cours de formation. [s:laxallstars] Des Lyonnais participent au rassemblement national de Suresnes au printemps 2011. [s:lille11-paris] L'association Lyon Lacrosse est déclarée le 26 octobre 2014. [jo:201400451050]
 
     Peu après, faute de joueurs en nombre suffisant de part et d'autre, Lyon et Orléans s'associent pour disputer le championnat de France. [s:f3-orleans]
   liens: {Instagram: "https://www.instagram.com/lyonlacrosse/"}
-  questions:
-    - "Le club a-t-il été continu depuis 2010, ou relancé en 2014 puis en 2018 ?"
-    - "Couleurs, lieu d'entraînement, résultats par saison."
 
 - id: nantes
   ville: Nantes
@@ -150,18 +126,12 @@
   officiel: "Nantes Lacrosse [jo:202500471376]"
   creation: "Déclaré le 16 novembre 2025 [jo:202500471376]"
   embleme: "Les Bâtisseurs [s:ouest-france] ; éléphant [s:wp-france] [c]"
-  couleurs: "[c]"
-  pratique: "[c]"
-  lieu: "[c]"
   palmares: []
   histoire: |
     L'association Nantes Lacrosse est déclarée le 16 novembre 2025 à Saint-Herblain. [jo:202500471376] L'équipe des Bâtisseurs commence à jouer début 2026. [s:ouest-france]
 
     France Lacrosse classe le club parmi ceux créés en 2026. [s:afl-clubs]
   liens: {Site: "https://batisseurs-nantes-lacrosse.assoconnect.com/"}
-  questions:
-    - "Nantes Lacrosse et Bâtisseurs Nantes Lacrosse désignent-ils bien la même association ?"
-    - "Couleurs, sections, lieu d'entraînement, résultats."
 
 - id: orleans
   ville: Orléans
@@ -169,24 +139,19 @@
   officiel: "Section de l'ASPTT Orléans [s:orleans-dragons]"
   creation: "Association Orléans Lacrosse déclarée le 12 août 2014 [jo:201400340604]"
   embleme: "Les Dragons [s:orleans-dragons]"
-  couleurs: "[c]"
   pratique: "Field, box et sixes [s:orleans-site]"
   lieu: "Stade Fernand-Sauget, Saint-Cyr-en-Val [s:orleans-site]"
   palmares:
-    - ["2018", "Championnat de France, à Orléans", "Participant, une victoire et une défaite", "[s:orleans-2018]"]
+    - ["2018", "Championnat de France, à Orléans", "Une victoire, une défaite", "[s:orleans-2018]"]
     - [2024-25, Championnat de France sixes, "4e", "[t:Ethan Hadjadj, décembre 2026]"]
     - ["2025-26", Championnat de France sixes, "Éliminé par Lille avant le dernier carré", "[s:ici-orleans-bilan]"]
   histoire: |
     Philip Grégoire découvre le sport dans le film American Pie, s'entraîne à la pause de midi avec un ami, Gilles [s:afl14-orleans], puis fonde les Dragons à Saint-Denis-en-Val. [s:f3-orleans] L'association est déclarée le 12 août 2014. [jo:201400340604] Trop peu nombreux, les joueurs s'associent à Lyon pour leurs premiers championnats. [s:f3-orleans]
 
-    Le club devient ensuite une section de l'ASPTT Orléans. [s:orleans-dragons]
+    Le club devient ensuite une section de l'ASPTT Orléans [s:orleans-dragons], présidée en 2019 par Gaëtan Hermant. [s:afl19-bureau] En mai 2019, il accueille un rassemblement national ouvert aux débutantes. [s:afl19-orleans]
 
-    Orléans accueille le championnat de France en juin 2018 [s:orleans-2018], puis les finales de la saison 2025-26 au stade Jancou. [s:orleans-ville]
+    Orléans accueille le championnat de France en juin 2018 et y bat Lille, 6-5 [s:orleans-2018], puis les finales de la saison 2025-26 au stade Jancou. [s:orleans-ville]
   liens: {Site: "https://orleanslacrosse.wixsite.com/orleanslacrosse", Instagram: "https://www.instagram.com/asptt_orleans_lacrosse_france/"}
-  questions:
-    - "Année d'entrée à l'ASPTT."
-    - "Classement final du championnat 2018 : chaque équipe a gagné un match."
-    - "Couleurs, résultats par saison."
 
 - id: paris
   ville: Paris
@@ -194,14 +159,13 @@
   officiel: "Paris Lacrosse [jo:202400340611]"
   creation: "Déclaré le 15 août 2024 [jo:202400340611]"
   embleme: "Phénix [s:wp-france] [c]"
-  couleurs: "[c]"
   pratique: "Deux équipes masculines, une équipe féminine [s:paris] [club]"
   lieu: "Stade Pershing, bois de Vincennes [s:paris]"
   palmares:
     - ["2009", Boxmania, "Vainqueur, Paris Psychos", "[s:box-hist]"]
     - ["2010", Boxmania, "4e", "[s:box-2010]"]
     - ["2013", Championnat de France, "3e", "[s:lille13-champions]"]
-    - ["2014", Championnat de France, "1er après deux journées sur trois, rang final inconnu", "[s:afl14-edition]"]
+    - ["2014", Championnat de France, "1er après deux journées sur trois", "[s:afl14-edition]"]
     - [2024-25, Championnat de France sixes, "5e", "[s:paris] [club]"]
     - [2025-26, Championnat de France sixes, "Champion, équipe 1", "[s:paris] [club]"]
     - [2025-26, Championnat de France sixes, "6e, équipe 2", "[s:paris] [club]"]
@@ -212,13 +176,10 @@
 
     Une première association Paris Lacrosse est déclarée le 24 novembre 2008. [jo:200800521361]
 
-    Deux autres suivent dans l'ouest parisien : Phoenix Lacrosse à Viroflay, de 2016 à 2020 [jo:201600441603] [jo:202000321335], et Paris Phoenix Lacrosse à Suresnes en 2019. [jo:201900181407]
+    Deux autres suivent dans l'ouest parisien : Phoenix Lacrosse à Viroflay, de 2016 à 2020 [jo:201600441603] [jo:202000321335], et Paris Phoenix Lacrosse à Suresnes en 2019. [jo:201900181407] Le club s'entraîne alors au stade Jean-Moulin. [s:afl19-clubs]
 
     L'association actuelle est déclarée le 15 août 2024. [jo:202400340611]
   liens: {Site: "https://www.parislacrosse.fr/", Instagram: "https://www.instagram.com/paris_lacrosse/"}
-  questions:
-    - "Quel lien entre les associations de 2008, 2016, 2019 et 2024, et quand le nom Phoenix apparaît-il ? À demander aux anciens, pas au bureau actuel."
-    - "Une source indépendante du club pour le titre 2025-26."
 
 - id: pau
   ville: Pau
@@ -226,18 +187,12 @@
   officiel: "Ohkwari Lacrosse [jo:202500161547]"
   creation: "Déclaré le 11 avril 2025 [jo:202500161547]"
   embleme: "Ours [s:wp-france] [c]"
-  couleurs: "[c]"
-  pratique: "[c]"
-  lieu: "[c]"
   palmares: []
   histoire: |
     Ohkwari Lacrosse est déclaré le 11 avril 2025 à Serres-Sainte-Marie, au nord-ouest de Pau. [jo:202500161547] France Lacrosse le cite parmi les jeunes clubs créés en 2025. [s:afl-clubs]
 
     En 2025-26, Pau s'engage en entente avec le Naaki du Comminges, qui déclare forfait en cours de saison. [s:wp-france] [c]
   liens: {Adhésion: "https://ohkwari-lacrosse.assoconnect.com/collect/description/605352-r-adhesion-saison-2025-2026"}
-  questions:
-    - "Origine du nom Ohkwari."
-    - "Couleurs, sections, lieu d'entraînement, résultats."
 
 - id: toulouse
   ville: Toulouse
@@ -245,11 +200,10 @@
   officiel: "Toulouse Lacrosse [jo:202300180568]"
   creation: "Déclaré le 18 avril 2023 [jo:202300180568]"
   embleme: "Oie grise, les Grey Geese [s:wp-france] [s:orleans-site]"
-  couleurs: "[c]"
   pratique: "Masculin ; féminin en alliance avec Bordeaux depuis 2025 [s:ici-gironde]"
-  lieu: "[c]"
+  lieu: "Le jeudi soir [s:toulouse-insta]"
   palmares:
-    - [2024-25, Championnat de France sixes, "2e", "[t:Ethan Hadjadj, décembre 2026]"]
+    - [2024-25, Championnat de France sixes, "2e", "[s:toulouse-insta] [t:Ethan Hadjadj, décembre 2026]"]
   histoire: |
     L'association est déclarée le 18 avril 2023 pour faire connaître le lacrosse au grand public. [jo:202300180568] Le club dit vouloir développer la pratique à Toulouse et dans sa région. [s:toulouse-helloasso]
 
@@ -257,24 +211,15 @@
 
     Les finales 2026-27 du championnat sont annoncées à Toulouse les 19 et 20 juin 2027. [s:afl-evenements]
   liens: {Liens: "https://linktr.ee/toulouselacrosse"}
-  questions:
-    - "Couleurs, lieu d'entraînement, résultats par saison."
 
 - id: troyes
   ville: Troyes
   nom: Troyes Lacrosse Club
   officiel: "Troyes Lacrosse Club [jo:202600350110]"
   creation: "Déclaré le 12 août 2026 [jo:202600350110]"
-  embleme: "[c]"
-  couleurs: "[c]"
-  pratique: "[c]"
-  lieu: "[c]"
   palmares: []
   histoire: |
-    Le club est fondé par Jules Klahr, étudiant à l'université de technologie de Troyes et joueur de l'équipe de France, qui a découvert le sport dans une école américaine. [s:parisien-troyes] L'association est déclarée le 12 août 2026. [jo:202600350110]
+    Le club est fondé par Jules Klahr, étudiant à l'université de technologie de Troyes et joueur de l'équipe de France, qui a découvert le sport dans une école américaine. [s:parisien-troyes] Il jouait auparavant au Naaki, dans le Comminges. [s:presse-pau] L'association est déclarée le 12 août 2026. [jo:202600350110]
 
     Des joueurs venus de Troyes étaient déjà présents au rassemblement d'Orléans en 2018. [s:orleans-2018]
   liens: {Instagram: "https://www.instagram.com/troyes_lacrosse/"}
-  questions:
-    - "Y avait-il un groupe organisé à Troyes en 2018 ?"
-    - "Emblème, couleurs, sections, lieu d'entraînement."

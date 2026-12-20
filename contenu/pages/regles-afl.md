@@ -49,8 +49,7 @@ Le club désigne une équipe A et une équipe B. On peut monter de B en A, pas d
 
 Chaque club peut nommer un « joker » : un joueur de l'équipe A autorisé à dépanner l'équipe B quand celle-ci compte quatre à sept joueurs de champ. [s:afl-championnat]
 
-## À éclaircir
+## À savoir
 
-- L'article 7.d demande aux joueuses d'une équipe mixte les protections de l'article 7.c, qui décrit l'équipement du gardien. Il s'agit peut-être d'une erreur de renvoi vers le 7.b. [s:afl-championnat] [c]
-- Le règlement du championnat ne concerne que les équipes masculines. Les règles des rencontres féminines restent à documenter. [s:afl-championnat] [c]
-- L'article 21 du règlement intérieur de 2024 demande un certificat médical pour jouer. Son application actuelle reste à vérifier. [s:afl-ri] [c]
+- Le règlement du championnat concerne les équipes masculines. [s:afl-championnat]
+- Le règlement intérieur de 2024 demande un certificat médical pour jouer. [s:afl-ri]

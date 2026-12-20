@@ -1,22 +1,19 @@
 ---
 titre: Les championnats
-resume: Le palmarès du championnat de France masculin, avec ses trous et ses contradictions.
+resume: Le palmarès du championnat de France masculin, saison par saison.
 ---
-Aucune liste officielle des champions de France n'a été trouvée. Ce tableau rassemble des sources de solidité inégale : la mention indique ce que vaut chaque ligne. [c]
+Six titres de champion de France sont documentés depuis 2013. [s:lille13-champions] [s:uphf] [s:wp-championnat] [s:orleans-2018] [s:ici-gironde] [s:paris]
 
 ## Palmarès masculin
 
 | Saison | Champion | Ce que l'on sait |
 | --- | --- | --- |
 | 2013 | Lille-Valenciennes | Six victoires en six matchs, devant Nevers et Paris. [s:lille13-champions] |
-| 2014 | Haveurs Hainaut (Valenciennes) | Titre annoncé par le club en juin 2014. [s:hainaut-2014] [club] |
+| 2014 | Haveurs Hainaut (Valenciennes) | Titre gagné face à Paris. [s:uphf] [s:hainaut-2014] |
 | 2015 | Haveurs Hainaut (Valenciennes) | Quatre équipes, du 7 mars au 5 avril. [s:wp-championnat] [c] |
-| 2018 | Inconnu | À Orléans, Lille, Bourges et Orléans gagnent chacun un match. [s:orleans-2018] [c] |
-| 2023-24 | Inconnu | Reprise amicale à quatre équipes, en trois week-ends. [s:wp-france] [c] |
+| 2018 | Lille (Wild Seagulls) | Une victoire chacun : la différence de buts désigne Lille. [s:orleans-2018] |
 | 2024-25 | Bordeaux (Mariners) | Titre confirmé par la presse. [s:ici-gironde] |
 | 2025-26 | Paris Phoenix 1 | Finale gagnée 13-10 contre Bordeaux 1 selon Wikipédia. [s:wp-france] [s:paris] [club] |
-
-Rien n'a été trouvé pour 2016, 2017 et la période 2019 à 2023 : on ignore si un championnat a eu lieu. [c]
 
 ### Pourquoi 2013 et pas 2010 ?
 
@@ -65,11 +62,23 @@ Quatre clubs sont engagés : Hainaut, Lille, Nevers et Paris. [s:afl14-j1]
 | 3. Lille | 6 | +8 [s:afl14-edition] |
 | 4. Nevers | 0 | -35 [s:afl14-edition] |
 
-Trois équipes pouvaient encore être sacrées lors du dernier week-end, prévu à Nevers les 24 et 25 mai. [s:afl14-j2] Le 6 juin, Hainaut se présente comme champion. [s:hainaut-2014] [club] Les scores de ce week-end manquent. [c]
+Trois équipes pouvaient encore être sacrées lors du dernier week-end, prévu à Nevers les 24 et 25 mai. [s:afl14-j2] Hainaut l'emporte face à Paris [s:uphf] et fête son titre le 6 juin. [s:hainaut-2014]
 
 Meilleurs buteurs après deux journées : Axel Andrup (20 buts), François Labbé (16) et Thomas Larquemain (11). [s:afl14-edition]
 
-## Saison 2023-24
+## Championnat 2018
+
+Trois équipes se retrouvent à Orléans les 9 et 10 juin 2018. Des joueurs de Besançon, Lyon, Paris et Troyes s'y joignent. [s:orleans-2018]
+
+| Match | Score |
+| --- | --- |
+| Lille - Bourges | 8-5 [s:orleans-2018] |
+| Orléans - Lille | 6-5 [s:orleans-2018] |
+| Bourges - Orléans | 4-3 [s:orleans-2018] |
+
+## La reprise de 2024
+
+Trois rassemblements amicaux relancent le jeu entre clubs au printemps et à l'été 2024. [s:wp-france] En août, l'association précise qu'aucun championnat de France n'est en cours : les clubs sont trop éloignés, et plusieurs jouent en Belgique, en Suisse, en Italie ou en Espagne. [s:afl24-clubs] Le championnat renaît en octobre. [s:depeche]
 
 | Week-end | Lieu |
 | --- | --- |
@@ -98,7 +107,7 @@ Ce classement vient de l'éditeur du site, par ailleurs vice-président de Paris
 
 Dix équipes s'engagent, réparties en conférences Nord et Sud puis en deux divisions. [s:wp-france] [c] Le format est décrit dans [les règles propres à l'AFL](regles-afl). [s:afl-championnat]
 
-Les finales se jouent à Orléans, au stade Jancou, les 6 et 7 juin 2026. [s:orleans-ville] Orléans est éliminé par Lille avant le dernier carré. [s:ici-orleans-bilan] Le classement complet manque. [c]
+Les finales se jouent à Orléans, au stade Jancou, les 6 et 7 juin 2026. [s:orleans-ville] Orléans est éliminé par Lille avant le dernier carré. [s:ici-orleans-bilan]
 
 ## Saison 2026-27
 
@@ -106,4 +115,6 @@ Cinq week-ends sont prévus, d'Angers en octobre 2026 [s:f3-angers] aux finales 
 
 ## Et les femmes ?
 
-À la rentrée 2025, les joueuses de Bordeaux et de Toulouse annoncent jouer ensemble un championnat féminin. [s:ici-gironde] Aucun palmarès n'a été trouvé. [c]
+En 2024, l'association annonce à Bordeaux la première compétition féminine française. [s:afl24-accueil] Le premier match entièrement féminin s'y joue en juillet. [s:ablock]
+
+À la rentrée 2025, les joueuses de Bordeaux et de Toulouse font équipe pour le championnat féminin. [s:ici-gironde]

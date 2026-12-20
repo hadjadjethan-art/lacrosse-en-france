@@ -9,7 +9,7 @@ En France, le championnat masculin se joue en sixes, avec quelques [règles prop
 | | Sixes | Field masculin | Field féminin | Box |
 | --- | --- | --- | --- | --- |
 | Joueurs sur le terrain | 6, gardien compris [s:wl-sixes] | 10 [s:wl-field-h] | 10 au maximum [s:wl-field-f] | 6, gardien compris [s:wl-box] |
-| Effectif maximal | 12 [s:wl-sixes] | [c] | 22 [s:wl-field-f] | 20, dont 18 joueurs de champ [s:wl-box] |
+| Effectif maximal | 12 [s:wl-sixes] | | 22 [s:wl-field-f] | 20, dont 18 joueurs de champ [s:wl-box] |
 | Terrain | 70 × 36 m [s:wl-sixes] | 91,4 à 100 m × 50 à 60 m [s:wl-field-h] | 91,4 à 100 m × 50 à 60 m [s:wl-field-f] | Aire fermée par des bandes, comme au hockey [s:wl-box] |
 | Durée | 4 × 8 min [s:wl-sixes] | 4 × 15 min [s:wl-field-h] | 4 × 15 min [s:wl-field-f] | 4 × 15 min [s:wl-box] |
 | Temps pour tirer | 30 s [s:wl-sixes] | 80 s [s:wl-field-h] | 80 s si le chrono de tir est utilisé [s:wl-field-f] | 30 s [s:wl-box] |

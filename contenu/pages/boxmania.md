@@ -1,6 +1,6 @@
 ---
-titre: Le Boxmania
-resume: Le tournoi de box de Lille, lancé en 2009.
+titre: Le box et le Boxmania
+resume: Le tournoi de Lille, la ligue franco-belge et les équipes de box.
 ---
 Le club de Lille lance ce tournoi en novembre 2009 [s:wp-france] [c] et le dispute en salle, à la Halle de Glisse. [s:box-2010] C'est alors le seul tournoi européen de box organisé dans le pays. [s:box-2010] [club]
 
@@ -10,13 +10,13 @@ Le club de Lille lance ce tournoi en novembre 2009 [s:wp-france] [c] et le dispu
 | --- | --- | --- | --- |
 | 2009 | Paris Psychos | Lille Spartiates | 1re et 2e sur trois [s:box-hist] |
 | 2010 | Lille Spartiates | Tilburg Titans (Pays-Bas) | Paris Psychos 4e [s:box-2010] |
-| 2011 | LC Pardubice (Tchéquie) | À confirmer | Lille 3e [s:lille13-palmares] [s:box-2012] |
-| 2012 | LC Pardubice | Straighteners (Pays-Bas) | Valenciennes 5e [s:box-2012] |
+| 2011 | LC Pardubice (Tchéquie) | | Lille 3e [s:lille13-palmares] [s:box-2012] |
+| 2012 | LC Pardubice | Straighteners (Pays-Bas) | Valenciennes 5e selon Lille [s:box-2012], 6e sur 9 selon le club [s:hainaut-2012] [x] |
 | 2013 | LC Pardubice | Islanders (Irlande) | EuroLaxCo 4e, Valenciennes 8e, Lille 9e [s:box-2013] |
 | 2014 | LC Pardubice | Dreadlax (Royaume-Uni) | Eurolaxco 6e, Lille 10e [s:box-2014] |
-| 2019 | À confirmer | Lille Métropole Lacrosse | Lille 2e [s:lille] [club] |
+| 2019 | | Lille Métropole Lacrosse | Lille 2e [s:lille] [club] |
 
-Aucun classement n'a été trouvé pour 2015 à 2018, ni après 2019. [c]
+L'édition 2016 se joue les 5 et 6 novembre. [s:afl17-accueil]
 
 ## À retenir
 
@@ -26,4 +26,19 @@ La même année, des Lilloises disputent leur premier match : associées à des 
 
 En finale 2012, Pardubice s'impose 13-2. [s:box-2012]
 
+En 2012, Valenciennes y gagne le premier match de son histoire, contre Paris. [s:hainaut-2012] [club]
+
 Un tournoi féminin, le She-Boxmania, existe aujourd'hui à côté du premier. [s:lille]
+
+## Les équipes de box
+
+En 2019, la fédération recense deux équipes formées de joueurs de plusieurs clubs, qui se croisent chaque année au Boxmania. [s:afl19-box]
+
+| Équipe | Joueurs |
+| --- | --- |
+| Fries & Cocks | Lille et Belgique [s:afl19-box] |
+| French Frog Lax | Orléans, Bourges et Lyon, sur le terrain de roller-hockey de Vierzon [s:afl19-box] |
+
+## La ligue franco-belge
+
+La French Belgian Box League est fondée en 2020 par des clubs français et belges. En 2021-22, les jeunes clubs d'Auvergne-Rhône-Alpes y engagent une sélection commune. [s:clermont-fbbl] Lille en est deuxième en 2020. [s:lille] [club]

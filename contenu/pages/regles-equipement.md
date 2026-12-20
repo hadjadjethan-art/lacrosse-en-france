@@ -20,7 +20,7 @@ Ce tableau croise le règlement sixes de World Lacrosse et celui du championnat 
 - des épaulières certifiées pour les hommes, contre les chocs au thorax ; [s:wl-sixes]
 - un plastron certifié pour les gardiens et gardiennes. [s:wl-sixes]
 
-Ces obligations visent les compétitions de World Lacrosse. Leur reprise par l'AFL reste à confirmer. [s:wl-sixes] [c]
+Ces obligations visent les compétitions de World Lacrosse. [s:wl-sixes]
 
 ## Les gardiens
 

@@ -18,7 +18,7 @@ resume: Les mots que l'on entend au bord du terrain, en français et en anglais.
 | Heritage | Équipes de France Lacrosse ouvertes aux joueurs d'origine française, sans condition de nationalité, pour des tournois non officiels. [s:afl-heritage] |
 | In-home | Joueur désigné avant le match pour purger les pénalités qui ne visent personne en particulier, ou celles du gardien. [s:wl-sixes] |
 | Intercrosse | Pratique voisine, sans contact, par laquelle a commencé l'équipe d'Isère Lacrosse. [s:isere-union] |
-| Man-up, man-down | Supériorité ou infériorité numérique pendant une pénalité. [c] |
+| Man-up, man-down | Supériorité ou infériorité numérique pendant une pénalité. [s:wl-field-h] |
 | Play-on | L'arbitre laisse jouer après une faute sur une balle libre, pour ne pas priver l'équipe lésée de son avantage. [s:wl-sixes] |
 | Possession alternée | Quand l'arbitre ne peut pas dire à qui revient la balle, les équipes la reçoivent chacune leur tour. [s:wl-sixes] |
 | Save | Arrêt ou déviation d'un tir par le gardien. [s:afl-championnat] |

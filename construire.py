@@ -116,16 +116,17 @@ for c in CLUBS:
     p = Page("club-" + c["id"], c["nom"], c["ville"], "Clubs")
     dl = f'<div><dt>Ville</dt><dd>{p.balises(e(c["ville"], False) + " [s:afl-clubs]")}</dd></div>'
     for k, n in CHAMPS:
+        if not c.get(k): continue  # rien trouvé : la ligne n'apparaît pas
         p.controle(c[k], f"({k}) "); dl += f"<div><dt>{n}</dt><dd>{p.balises(c[k])}</dd></div>"
     if c["palmares"]:
         for l in c["palmares"]: p.controle(l[3], "(palmarès) ")
         pal = '<div class="scroll"><table><thead><tr><th>Saison</th><th>Compétition</th><th>Résultat</th></tr></thead><tbody>' + "".join(
             f"<tr><td>{a}</td><td>{b}</td><td>{p.balises(r + ' ' + s)}</td></tr>" for a, b, r, s in c["palmares"]) + "</tbody></table></div>"
-    else: pal = f'<p>{p.balises("Aucun résultat publié dans les sources consultées. [c]")}</p>'
+    else: pal = ""
+    pal = pal and "<h2>Palmarès</h2>" + pal
     for b in re.split(r"\n\s*\n", c["histoire"]): p.controle(b, "(histoire) ")
-    li = "".join(f'<li><a href="{e(u)}" rel="noopener">{n}</a></li>' for n, u in c["liens"].items()) or "<li>Aucun lien officiel trouvé.</li>"
-    p.corps = (f'<dl class="fiche">{dl}</dl><h2>Histoire</h2>{lien(md(p.balises(c["histoire"])))}<h2>Palmarès</h2>{pal}<h2>Liens officiels</h2><ul class="liens">{li}</ul>'
-               f'<aside class="manque"><h2>Ce qu’il reste à trouver</h2><ul>{"".join(f"<li>{q}</li>" for q in c["questions"])}</ul><p>Fiche non relue par le club.</p></aside>')
+    li = "".join(f'<li><a href="{e(u)}" rel="noopener">{n}</a></li>' for n, u in c["liens"].items())
+    p.corps = (f'<dl class="fiche">{dl}</dl><h2>Histoire</h2>{lien(md(p.balises(c["histoire"])))}{pal}{li and f'<h2>Liens officiels</h2><ul class="liens">{li}</ul>'}')
     ajoute(p)
 
 p = Page("clubs", "Les clubs", "Douze clubs sont listés par France Lacrosse en 2026. Ils sont rangés ici par ville.", "Clubs")
@@ -141,10 +142,9 @@ fin = {a["rna"]: a for a in ASSO if a["type"] == "Dissolution"}
 lg = ""
 for a in sorted((a for a in ASSO if a["type"] == "Création"), key=lambda a: a["declaration"], reverse=True):
     f = fin.get(a["rna"]) if a["rna"] else None
-    lg += f'<tr><td>{e(a["titre"])}</td><td>{e(a["commune"] or "")}</td><td>{p.balises(jour(a["declaration"]) + " [jo:%s]" % a["annonce"])}</td><td>{p.balises(jour(f["declaration"]) + " [jo:%s]" % f["annonce"]) if f else "Aucune parue"}</td></tr>'
+    lg += f'<tr><td>{e(a["titre"])}</td><td>{e(a["commune"] or "")}</td><td>{p.balises(jour(a["declaration"]) + " [jo:%s]" % a["annonce"])}</td><td>{p.balises(jour(f["declaration"]) + " [jo:%s]" % f["annonce"]) if f else ""}</td></tr>'
 p.corps = (f'<p>{len([a for a in ASSO if a["type"]=="Création"])} créations et {len(fin)} dissolutions trouvées en cherchant « lacrosse » dans les annonces. Une association sans dissolution publiée peut très bien ne plus avoir d’activité.</p>'
-           f'<div class="scroll"><table><thead><tr><th>Association</th><th>Commune</th><th>Création</th><th>Dissolution</th></tr></thead><tbody>{lg}</tbody></table></div>'
-           f'<p>{p.balises("Un club de Besançon, créé en 2017 selon le site d’Orléans, n’apparaît pas dans cette recherche. [s:orleans-besancon]")}</p>')
+           f'<div class="scroll"><table><thead><tr><th>Association</th><th>Commune</th><th>Création</th><th>Dissolution</th></tr></thead><tbody>{lg}</tbody></table></div>')
 ajoute(p)
 
 # Chronologie
@@ -162,14 +162,14 @@ ajoute(p)
 
 # Accueil
 ac = Page("index", NOM, "L’encyclopédie libre et sourcée du lacrosse français.")
-ac.corps = (f'<section class="hero"><div><h1>Lacrosse en France</h1><p>Règles, clubs, palmarès : ce que l’on sait, d’où on le tient, et ce qui reste à confirmer.</p></div>{terrain()}</section>'
+ac.corps = (f'<section class="hero"><div><h1>Lacrosse en France</h1><p>Règles, clubs, palmarès : ce que l’on sait, et d’où on le tient.</p></div>{terrain()}</section>'
   '<section class="portes"><a href="regles.html"><h2>Comprendre le jeu</h2><p>Sixes, field, box, et les règles propres au championnat de France.</p></a>'
   '<a href="clubs.html"><h2>Trouver un club</h2><p>Douze fiches bâties sur le même modèle, d’Angers à Troyes.</p></a>'
-  '<a href="championnats.html"><h2>Suivre le championnat</h2><p>Le palmarès depuis 2013, et les saisons dont on ne sait rien.</p></a>'
+  '<a href="championnats.html"><h2>Suivre le championnat</h2><p>Le palmarès depuis 2013, saison par saison.</p></a>'
   '<a href="equipes.html"><h2>Suivre les Bleus</h2><p>Dix-huit ans de tournois, adversaire par adversaire.</p></a>'
   '<a href="histoire.html"><h2>Remonter le temps</h2><p>Une démonstration au Parc des Princes en 1913, puis le vrai départ à Lille en 2006.</p></a>'
   '<a href="anciens-clubs.html"><h2>Retrouver un ancien club</h2><p>Haveurs, Squales, Bûcherons : les équipes qui ont compté.</p></a></section>'
-  '<section class="avenir"><h2>Aidez à compléter</h2><p>Il manque surtout des documents sur les années 2015 à 2023 : résultats, photos, souvenirs de joueurs.</p><p><a href="a-propos.html">Comment les faits sont vérifiés</a></p></section>')
+  '<section class="avenir"><h2>Racontez votre histoire</h2><p>Résultats, vieux programmes, souvenirs de joueurs : toute trace peut enrichir une page.</p><p><a href="a-propos.html">Comment les faits sont vérifiés</a></p></section>')
 ajoute(ac)
 
 if erreurs:

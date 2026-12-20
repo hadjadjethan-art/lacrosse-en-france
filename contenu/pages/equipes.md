@@ -8,13 +8,13 @@ La première sélection joue en août 2008, l'année où naît l'Association fra
 
 | Année | Compétition | Lieu | Place |
 | --- | --- | --- | --- |
-| 2008 | Championnat d'Europe | Lahti (Finlande) | 17e sur 18 [s:wp-france] [c] |
+| 2008 | Championnat d'Europe | Lahti (Finlande) | 17e sur 18 [s:afl19-histo] |
 | 2010 | Championnat du monde | Manchester (Angleterre) | 27e sur 29 [s:afl14-resultats] |
 | 2012 | Championnat d'Europe | Amsterdam (Pays-Bas) | 16e sur 17 [s:wp-france] [c] |
 | 2013 | Celtic Cup, tournoi de préparation | Limerick (Irlande) | Une victoire, une défaite [s:lille13-irlande] |
-| 2014 | Championnat du monde | Denver (États-Unis) | 31e sur 38 [s:wp-monde2014] [c] |
-| 2016 | Championnat d'Europe | Budapest (Hongrie) | 23e sur 24 [s:wp-euro2016] [c] |
-| 2018 | Championnat du monde | Netanya (Israël) | 33e sur 46 [s:wp-monde2018] [c] |
+| 2014 | Championnat du monde | Denver (États-Unis) | 31e sur 38 [s:afl19-histo] |
+| 2016 | Championnat d'Europe | Budapest (Hongrie) | 23e sur 24 [s:afl19-histo] |
+| 2018 | Championnat du monde | Netanya (Israël) | 33e sur 46 [s:afl19-histo] |
 | 2022 | Championnat d'Europe, qualificatif | Wroclaw (Pologne) | 12e sur 22 [s:wp-france] [c] |
 | 2023 | Championnat du monde | San Diego (États-Unis) | 18e, meilleur résultat [s:afl-equipes] |
 | 2025 | Championnat d'Europe | Wroclaw (Pologne) | 8e sur 24 [s:wl-euro25] |
@@ -32,6 +32,10 @@ Vingt-quatre joueurs et joueuses avaient préparé ce dernier tournoi lors d'un 
 
 ## Scores retrouvés
 
+### Championnat d'Europe 2008
+
+La France bat l'Italie, son premier succès : 6-3 selon la fédération [s:afl19-histo], 7-4 selon Wikipédia. [s:wp-france] [x]
+
 ### Championnat du monde 2010
 
 | Date | Adversaire | Score de la France |
@@ -43,6 +47,10 @@ Vingt-quatre joueurs et joueuses avaient préparé ce dernier tournoi lors d'un 
 | 20 juillet | Mexique | Victoire 10-6 [s:afl14-resultats] |
 | 22 juillet | Danemark | Défaite 7-9 [s:afl14-resultats] |
 | 23 juillet | Argentine | Victoire 10-8 [s:afl14-resultats] |
+
+### Championnat d'Europe 2012
+
+La France bat l'Espagne [s:afl19-histo], 11-10 selon Wikipédia. [s:wp-france] [c]
 
 ### Celtic Cup 2013
 
@@ -74,6 +82,7 @@ La version française de Wikipédia donne un autre adversaire pour le quatrième
 | Pologne | Défaite 3-10 [s:wp-euro2016] [c] |
 | Russie | Défaite 4-12 [s:wp-euro2016] [c] |
 | Slovaquie | Défaite 2-11 [s:wp-euro2016] [c] |
+| Slovénie, dernier match | Victoire [s:afl19-histo] |
 
 ### Championnat du monde 2018
 
@@ -85,13 +94,25 @@ La version française de Wikipédia donne un autre adversaire pour le quatrième
 | Ouganda | Victoire 14-5 [s:wp-monde2018] [c] |
 | République tchèque | Défaite 7-14 [s:wp-monde2018] [c] |
 
+### Championnat du monde 2023
+
+| Adversaire | Score de la France |
+| --- | --- |
+| Japon | Défaite 2-15 [s:wp-monde2023] [c] |
+| Danemark | Victoire 13-4 [s:wp-monde2023] [c] |
+| Ouganda | Victoire 13-5 [s:wl-monde23] |
+| Pays de Galles | Défaite 6-7 [s:wp-monde2023] [c] |
+| Lettonie | Victoire 8-5 [s:wp-monde2023] [c] |
+| Mexique | Défaite 8-10 [s:wp-monde2023] [c] |
+| Philippines, pour la 17e place | Défaite 5-13 [s:wp-monde2023] [c] |
+
 ### Championnat d'Europe 2025
 
 | Adversaire | Score de la France |
 | --- | --- |
 | Grèce | Victoire 10-9, but dans les dernières secondes [s:wl-euro25-grece] |
 | Angleterre, quart de finale | Défaite 4-18 [s:wl-euro25-angl] |
-| Allemagne, dernier match | Défaite, score à retrouver [s:wl-euro25] |
+| Allemagne, dernier match | Défaite [s:wl-euro25] |
 
 Cette dernière défaite coûte aux Bleus une place au championnat du monde 2027, au Japon. [s:wl-euro25]
 
@@ -106,8 +127,8 @@ En 2025, Lucas Menendez marque quatre buts contre la Grèce. Le gardien Joseph V
 | Période | Entraîneur |
 | --- | --- |
 | 2010 | Billy Tauzin [s:laxallstars] |
-| 2018 | James Johnson [s:lax-2018] |
-| Après 2018 | Brendan Bonacum, dates inconnues [s:wp-edf] [c] |
+| 2016 et 2018 | James Johnson [s:afl17-equipe] [s:lax-2018] |
+| 2019 | Brendan Bonacum, membre de l'encadrement [s:afl19-staff] |
 | 2025-2026 | Dylan Snyder, entraîneur en chef [s:afl-equipes] |
 
 ## Groupes annoncés
@@ -120,6 +141,13 @@ Liste officielle publiée avant le tournoi : elle peut différer des joueurs pr�
 - **Défenseurs :** Cédric Montay, Aurélien Saint-Paul, Nick Rodricks, Jesse Chedotal, Tom Marples, Robin Helsby. [s:afl14-denver]
 - **Milieux :** Grégoire Rouet, Alexis Annoot, Benoît Brassart, Nicolas Breuillé, Maxime Chilinski, Félix De Clercq, Dom Sandy, Andrew Grier, Vincent Bouchet, Nicolas Carton. [s:afl14-denver]
 - **Attaquants :** François Labbé, Axel Andrup, Jared Baumeister, Brady Martin, Pierre Atkinson. [s:afl14-denver]
+
+### Budapest 2016
+
+- **Gardien :** Joseph Varela. [s:afl17-equipe]
+- **Défenseurs :** Maxime Chilinski, Nicolas Carton, François Carton, Jesse Chedotal. [s:afl17-equipe]
+- **Milieux :** Dylan Snyder, Benoît Brassart, Christophe Brenon, Dominic Sandy, Étienne Desoil, Gaëtan Hermant, Gauthier Sauvebois, Richard Lu, Thomas Flamen. [s:afl17-equipe]
+- **Attaquants :** Liman Metolli, François Labbé, Baptiste Desoil, Paul Lefebvre, Nicolas Constant, Jared Baumeister. [s:afl17-equipe]
 
 ### Netanya 2018
 
