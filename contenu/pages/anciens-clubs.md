@@ -2,7 +2,7 @@
 titre: Anciens clubs et autres groupes
 resume: Les équipes d'hier et d'aujourd'hui qui ne figurent pas sur la liste de France Lacrosse.
 ---
-Dix-neuf équipes ont joué, ou se sont déclarées, hors de la liste actuelle de France Lacrosse. [s:afl-clubs] Les témoignages d'anciens joueurs sont les bienvenus.
+Vingt-trois équipes ont joué, ou se sont déclarées, hors de la liste actuelle de France Lacrosse. [s:afl-clubs] À Paris et à Bourges, un nouveau club existe aujourd'hui : ses résultats sont sur sa propre fiche. Les témoignages d'anciens joueurs sont les bienvenus.
 
 ## Vue d'ensemble
 
@@ -10,6 +10,7 @@ Dix-neuf équipes ont joué, ou se sont déclarées, hors de la liste actuelle d
 | --- | --- | --- |
 | Amiens | Amiens Lacrosse | Déclaré en octobre 2024 [jo:202400441828] |
 | Besançon | La Meute de l'Est | Fondé en 2017 [s:besancon-2019], reconnu en 2019 [s:afl19-clubs] |
+| Bourges | Bourges Lacrosse, premier du nom | Déclaré en octobre 2016 [jo:201600440297] |
 | Briançon | Bûcherons Haut Alpins | Créé en 2012 [s:afl14-clubs] |
 | Brioude et Le Puy | Lacrosse Velay | Déclaré en août 2021 [jo:202100340525] |
 | Caen | Vikings Lacrosse Caen | 2024 [jo:202400350156] à 2026 [jo:202600400381] |
@@ -22,11 +23,45 @@ Dix-neuf équipes ont joué, ou se sont déclarées, hors de la liste actuelle d
 | Miramont-de-Comminges | Naaki Lacrosse Comminges | 2021 [jo:202100460344] à 2026 [jo:202600480906] |
 | Montpellier | Montpellier Lacrosse | 2024 [jo:202400360587] à 2026 [jo:202600171029] |
 | Nevers | Nevers Lacrosse Club | Déclaré en juillet 2009 [jo:200900311073] |
+| Paris et Suresnes | Paris Lacrosse, premier du nom | Actif dès 2006 [s:paris-2007], déclaré en 2008 [jo:200800521361] |
 | Reims | Reims Lacrosse | Reconnu en 2019 [s:afl19-clubs] |
 | Roanne | Roanne Lacrosse, LAX 42 | Déclaré en août 2012 [jo:201200360477] |
+| Suresnes | Paris Phoenix Lacrosse | Déclaré en avril 2019 [jo:201900181407] |
 | Taninges | Comets Club de Lacrosse | Déclaré en avril 2025 [jo:202500191412] |
 | Valbonne | Riviera Lacrosse | Déclaré en octobre 2024 [jo:202400440054] |
 | Valenciennes et Condé-sur-l'Escaut | Haveurs Hainaut Lacrosse | Déclarés en mai 2011 [jo:201100221147] |
+| Viroflay | Phoenix Lacrosse | 2016 [jo:201600441603] à 2020 [jo:202000321335] |
+
+## Paris avant 2024
+
+Ces clubs ne sont pas celui d'aujourd'hui, [Paris Lacrosse](club-paris), déclaré le 15 août 2024. [jo:202400340611] Ce mois-là, aucun club parisien ne figure sur la liste de l'association nationale. [s:afl24-clubs]
+
+### Paris Lacrosse, premier du nom
+
+Un site parisien présente le jeu dès novembre 2006. [s:paris-2007] L'entraîneur national de 2010 en attribue le lancement à un étudiant allemand. [s:laxallstars] En février 2007, l'équipe s'entraîne au bois de Vincennes et joue son premier tournoi à Lille. [s:paris-2007] L'association est déclarée le 24 novembre 2008. [jo:200800521361]
+
+Les joueurs s'appellent les Psychos vers 2010 et s'entraînent à Suresnes. [s:lille11-paris] En 2014, la liste fédérale donne Mercenaires pour les hommes et Révolution pour les femmes. [s:afl14-clubs]
+
+| Année | Compétition | Résultat |
+| --- | --- | --- |
+| 2009 | Boxmania | Vainqueur [s:box-hist] |
+| 2010 | Boxmania | 4e [s:box-2010] |
+| 2013 | Championnat de France de field | 3e [s:lille13-champions] |
+| 2014 | Championnat de France de field | 1er après deux journées sur trois [s:afl14-edition] |
+
+### Phoenix Lacrosse
+
+Déclarée à Viroflay en octobre 2016 [jo:201600441603], l'association est dissoute en juillet 2020. [jo:202000321335]
+
+### Paris Phoenix Lacrosse
+
+L'association est déclarée à Suresnes en avril 2019. [jo:201900181407] Fin 2019, la fédération situe le club parisien au stade Jean-Moulin. [s:afl19-clubs]
+
+## Bourges, premier du nom
+
+L'association est déclarée en octobre 2016 à Saint-Doulchard. [jo:201600440297] Elle figure sur les listes fédérales de 2017 [s:afl17-clubs] et de 2019. [s:afl19-clubs] Un de ses joueurs, Yohan Maillot, est alors trésorier de l'association nationale. [s:afl19-bureau]
+
+En juin 2018, au championnat de France de field, elle bat Orléans 4-3 et s'incline 8-5 contre Lille. [s:orleans-2018] Le [club actuel](club-bourges) est une autre association, déclarée en 2026. [jo:202600220249]
 
 ## Valenciennes, les Haveurs
 

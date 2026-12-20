@@ -40,15 +40,10 @@
   ville: Bourges
   nom: Bourges Lacrosse
   officiel: "Bourges Lacrosse [jo:202600220249]"
-  creation: "Déclaré le 17 mai 2026 ; une première association du même nom date du 11 octobre 2016 [jo:202600220249] [jo:201600440297]"
-  palmares:
-    - ["2018", "Championnat de France (field), à Orléans", "Une victoire, une défaite", "[s:orleans-2018]"]
+  creation: "Déclaré le 17 mai 2026 [jo:202600220249]"
+  palmares: []
   histoire: |
-    Une première association Bourges Lacrosse est déclarée en octobre 2016 à Saint-Doulchard. [jo:201600440297] Elle figure sur les listes fédérales de 2017 [s:afl17-clubs] et de 2019. [s:afl19-clubs] En juin 2018, au championnat de France, elle bat Orléans 4-3 et s'incline 8-5 contre Lille. [s:orleans-2018]
-
-    Un de ses joueurs, Yohan Maillot, est alors trésorier de l'association nationale. [s:afl19-bureau]
-
-    Le club actuel est une nouvelle association, déclarée le 17 mai 2026 à Moulins-sur-Yèvre. [jo:202600220249] France Lacrosse le range parmi les clubs créés en 2026. [s:afl-clubs]
+    Le club actuel est une nouvelle association, déclarée le 17 mai 2026 à Moulins-sur-Yèvre. [jo:202600220249] France Lacrosse le range parmi les clubs créés en 2026. [s:afl-clubs] Un premier club du même nom, né en 2016, est présenté avec [les anciens clubs](anciens-clubs). [jo:201600440297]
   liens: {Instagram: "https://www.instagram.com/bourges.lacrosse18/"}
 
 - id: grenoble
@@ -160,23 +155,13 @@
   pratique: "Deux équipes masculines, une équipe féminine [s:paris] [club]"
   lieu: "Stade Pershing, bois de Vincennes [s:paris]"
   palmares:
-    - ["2009", Boxmania, "Vainqueur, Paris Psychos", "[s:box-hist]"]
-    - ["2010", Boxmania, "4e", "[s:box-2010]"]
-    - ["2013", Championnat de France (field), "3e", "[s:lille13-champions]"]
-    - ["2014", Championnat de France (field), "1er après deux journées sur trois", "[s:afl14-edition]"]
     - [2024-25, Championnat de France sixes, "5e", "[s:paris] [club]"]
     - [2025-26, Championnat de France sixes, "Champion, équipe 1", "[s:paris] [club]"]
     - [2025-26, Championnat de France sixes, "6e, équipe 2", "[s:paris] [club]"]
   histoire: |
-    Un site parisien présente le jeu dès novembre 2006. [s:paris-2007] L'entraîneur national de 2010 en attribue le lancement à un étudiant allemand. [s:laxallstars] En février 2007, l'équipe s'entraîne au bois de Vincennes et joue son premier tournoi à Lille. [s:paris-2007]
+    Le club actuel est une nouvelle association, déclarée le 15 août 2024. [jo:202400340611] Elle remporte le championnat de France de sixes en 2025-26, sa deuxième saison. [s:paris] [club]
 
-    L'équipe s'appelle les Psychos vers 2010 et s'entraîne à Suresnes. [s:lille11-paris] La liste fédérale de 2014 donne d'autres noms : Mercenaires pour les hommes, Révolution pour les femmes. [s:afl14-clubs]
-
-    Une première association Paris Lacrosse est déclarée le 24 novembre 2008. [jo:200800521361]
-
-    Deux autres suivent dans l'ouest parisien : Phoenix Lacrosse à Viroflay, de 2016 à 2020 [jo:201600441603] [jo:202000321335], et Paris Phoenix Lacrosse à Suresnes en 2019. [jo:201900181407] Le club s'entraîne alors au stade Jean-Moulin. [s:afl19-clubs]
-
-    L'association actuelle est déclarée le 15 août 2024. [jo:202400340611]
+    D'autres clubs ont porté le lacrosse parisien avant lui, dès 2006. Leur histoire et leurs résultats sont présentés avec [les anciens clubs](anciens-clubs). En août 2024, Paris ne figure plus sur la liste de l'association nationale. [s:afl24-clubs]
   liens: {Site: "https://www.parislacrosse.fr/", Instagram: "https://www.instagram.com/paris_lacrosse/"}
 
 - id: pau

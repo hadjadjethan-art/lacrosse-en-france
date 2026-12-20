@@ -10,7 +10,7 @@ En mars 1903, la revue La Vie au grand air consacre plusieurs pages au « lacros
 
 Tout part d'une présentation de la fédération européenne au salon Vital'Sport de Décathlon, en 2006. Un groupe d'amis lillois se lance avec le matériel qu'elle leur envoie : dix crosses, dix paires de gants, dix casques. [s:lille13-histoire]
 
-À Paris, un site présente déjà le jeu en novembre 2006. Le club s'entraîne au bois de Vincennes l'hiver suivant. [s:paris-2007]
+À Paris, un site présente déjà le jeu en novembre 2006. Le club s'entraîne au bois de Vincennes l'hiver suivant. [s:paris-2007] Ce [premier club parisien](anciens-clubs) n'est pas l'actuel, déclaré en 2024. [jo:202400340611]
 
 En février 2007, les deux équipes se retrouvent à Lille avec des joueurs de La Haye. Paris bat Lille 2-1, dans ce que le club parisien appelle le premier match entre équipes françaises. Il reconnaît n'avoir aligné qu'un seul Français. [s:paris-2007] [club]
 

@@ -45,6 +45,8 @@ Le premier match entièrement féminin en France se joue en juillet 2024. [s:abl
 | 2015 | Haveurs Hainaut (Valenciennes) | Quatre équipes, du 7 mars au 5 avril. [s:wp-championnat] [c] |
 | 2018 | Lille (Wild Seagulls) | Une victoire chacun : la différence de buts désigne Lille. [s:orleans-2018] |
 
+Le Paris et le Bourges de cette époque ne sont pas les clubs actuels, déclarés en 2024 [jo:202400340611] et 2026 [jo:202600220249] : voir [les anciens clubs](anciens-clubs).
+
 ### Pourquoi 2013 et pas 2010 ?
 
 Le club de Lille cite aujourd'hui un titre de champion de France 2010. [s:lille] [x] Les documents d'époque disent autre chose : le règlement de 2013 parle de première édition [s:afl13-reglement] et le palmarès que le club affichait alors ne cite aucun titre national pour 2010. [s:lille13-palmares] En 2011, l'association jugeait encore qu'un championnat prendrait des années. [s:lille11-paris]
